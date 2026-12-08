@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>2027年度 第4期生募集｜名古屋ギタークラブ｜はじめてでも楽しく学べるギタークラブ（名古屋）</title>
-<meta name="description" content="名古屋ギタークラブは、はじめての方でも基礎から楽しくギターを学べるクラブです。中学生を中心に、親子でも、幅広い世代の方が参加できます。2027年度 第4期生募集。">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex"><!-- 正式公開時に削除 -->
+<title>2027年度 第4期生募集｜名古屋ギタークラブ｜初心者から3ヶ月で5曲以上</title>
+<meta name="description" content="弾ける喜びを、一生の楽しみに。名古屋ギタークラブは、初心者からギターを学べるクラブです。中学生を中心に幅広い年齢の方、親子でも参加できます。2027年度 第4期生（定員35名）募集。まずは無料説明会・見学会へ。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="弾ける喜びを、一生の楽しみに。｜名古屋ギタークラブ 2027年度 第4期生募集">
-<meta property="og:description" content="はじめての方でも、基礎から楽しく学べる名古屋ギタークラブ。中学生を中心に、親子でも、幅広い世代の方が音楽を楽しめる場所です。">
-<meta property="og:image" content="images/ogp.png"><!-- 【要作成】OGP画像 1200×630 -->
+<meta property="og:description" content="初心者から、3ヶ月で5曲以上。充実した学習環境と成果保証で、ギターのある毎日をサポートします。">
+<meta property="og:image" content="images/ogp.png"><!-- TODO: OGP画像 1200×630 を作成 -->
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -17,70 +17,126 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"名古屋ギタークラブ","alternateName":"Nagoya Guitar Club","url":"https://guitarclub.nagomyu.com/","logo":"https://guitarclub.nagomyu.com/images/logo-square.png","slogan":"Life with Music"}
+</script>
 </head>
 <body>
 <script>document.documentElement.classList.add('js');</script>
 
-<!-- ★ 年度ごとの更新はここ（募集概要・FAQは全体実装で追加） -->
+<!-- =====================================================================
+  ★ 募集期間中の更新はこのブロックだけで行えます
+  - null の項目は公開画面で「決まり次第お知らせします」になります
+  - confirmed:false の項目は公開画面に表示されません
+  - URLの末尾に ?preview を付けると、未確定の箇所（TODO）が赤く表示されます
+  ===================================================================== -->
 <script>
 window.SITE = {
-  year: "2027",     // 募集年度
-  term: "4",        // 期数
-  entryUrl: null,   // 【要確認】申し込みURL（null の間はボタンに「調整中」と表示）
-  contactUrl: null, // 【要確認】問い合わせ先（公式LINEなど）
+  year: "2027",
+  term: "4",
+  capacity: 35,
 
-  // 募集概要：値が null の項目は「調整中」と表示されます
-  info: [
-    ["募集対象",       null],
-    ["対象年齢",       null],
-    ["募集人数",       null],
-    ["活動開始時期",   null],
-    ["活動曜日・時間", null],
-    ["活動場所",       null],
-    ["活動頻度",       null],
-    ["対応楽器",       null],
-    ["月額費用",       null],
-    ["その他の費用",   null],
-    ["親子受講について", null],
-    ["楽器の準備について", null],
-    ["申し込み方法",   null]
+  // 受付状況：open（募集中）／closed（受付終了）／rolling（随時募集）
+  recruitStatus: "open",
+
+  // 説明会・見学会の日程
+  //   status: confirmed（確定）／tentative（予定）
+  //   url: 申し込みページ。null の間は申し込みボタンを出しません
+  //   openFrom / openUntil: 受付期間（"2027-01-01" の形式。null なら制限なし）
+  //   visible: false で非表示　priority: 小さいほど優先して表示
+  events: [
+    { name:"無料説明会", type:"session", date:"2027-01-31", dateLabel:"1月31日（日）", time:null, status:"confirmed", format:null, url:null, openFrom:null, openUntil:null, visible:true, priority:1 },
+    { name:"発表会見学", type:"visit",   date:"2027-03-27", dateLabel:"3月27日（土）", time:null, status:"tentative", format:null, url:null, openFrom:null, openUntil:null, visible:true, priority:2 },
+    { name:"クラブ会見学", type:"visit", date:"2027-04-10", dateLabel:"4月10日（土）", time:null, status:"tentative", format:null, url:null, openFrom:null, openUntil:null, visible:true, priority:2 },
+    { name:"説明会",     type:"session", date:"2027-04-11", dateLabel:"4月11日（日）", time:null, status:"tentative", format:null, url:null, openFrom:null, openUntil:null, visible:true, priority:2 },
+    { name:"クラブ会見学", type:"visit", date:"2027-04-24", dateLabel:"4月24日（土）", time:null, status:"tentative", format:null, url:null, openFrom:null, openUntil:null, visible:true, priority:2 },
+    { name:"第4期生 活動スタート", type:"start", date:"2027-04-25", dateLabel:"4月25日（日）", time:null, status:"tentative", format:null, url:null, openFrom:null, openUntil:null, visible:true, priority:3 }
   ],
 
-  // よくある質問：回答が null の質問は「回答を準備中です」と表示されます
+  // 録画説明会：視聴できる状態になったら visible:true と url を設定
+  recordedSession: { visible:false, url:null },
+
+  // 公式LINE（問い合わせ・申し込み後の連絡用。補助的な導線）
+  lineUrl: null,
+
+  // 成果保証（confirmed:true にすると条件が公開画面に表示されます）
+  guarantee: {
+    condition: "1回5分以上の練習を、週3回以上続けること",   // 2026年度の条件
+    refund: "3ヶ月で5曲以上弾けるようにならなかった場合は、返金します",
+    confirmed: true   // 2026-12-08 ユーザー確認：2026年度と同じ条件
+  },
+
+  // 家族割（confirmed:true で金額を表示）
+  familyDiscount: {
+    rows: [["2名で参加","月額 6,300円 ＋ 2,500円"],["3名で参加","月額 6,300円 ＋ 5,000円"]],
+    note: "親子・きょうだい、どちらの組み合わせでも利用できます。保険料は1人ごとに年1,200円です。",
+    confirmed: true   // 2026-12-08 ユーザー確認
+  },
+
+  // 説明会のご予約特典（confirmed:true で内容を表示）
+  bonus: {
+    items: ["実際のギタークラブの様子","ギター入門者におすすめのギター","ギターの基本（チューニング・姿勢・構え方・ピックの持ち方）"],
+    confirmed: true   // 2026-12-08 ユーザー確認：2026年度の3点を継続
+  },
+
+  // 指導実績の数値（asOf を更新して使います）
+  stats: { asOf:"2026年10月時点", years:"14", students:"150", youtube:"6,100" },
+
+  // 募集概要（[項目, 内容] 内容が null なら「決まり次第お知らせします」）
+  info: [
+    ["募集定員", "35名"],
+    ["対象", "中学生を中心とした幅広い年齢の方（はじめての方、親子での参加も歓迎）"],
+    ["対象年齢", null],
+    ["活動開始", "2027年4月"],
+    ["活動頻度・時間", "月2回・1回80分"],
+    ["活動曜日・時間帯", null],
+    ["活動場所", "体育館"],
+    ["会場名・所在地", null],
+    ["指導体制", "講師3名体制"],
+    ["学べる楽器", "ギター"],
+    ["月額会費", "6,300円"],
+    ["年間保険料", "1,200円"],
+    ["家族割", "2名で参加：月額 6,300円＋2,500円／3名で参加：月額 6,300円＋5,000円（親子・きょうだい）"],
+    ["参加方法", "会場での参加のほか、Zoomでの参加もできます"]
+  ],
+
+  // よくある質問（回答が null の質問は公開画面に表示されません）
   faq: [
-    ["ギターを触ったことがなくても参加できますか？", "はい。はじめてギターに触る方を前提に、チューニングや構え方から順番に、動画教材とオリジナル楽譜で一歩ずつ進めます。"],
-    ["楽譜が読めなくても大丈夫ですか？", null],
-    ["楽器を持っていなくても参加できますか？", null],
-    ["中学生以外でも参加できますか？", null],
-    ["親子で一緒に参加できますか？", "はい、親子での受講に対応しています。制度や料金は募集概要でご案内します。"],
-    ["大人の初心者でも参加できますか？", null],
-    ["学校や塾、他の習い事と両立できますか？", null],
-    ["欠席した場合はどうなりますか？", "会場に来られない日はZoomで参加できます。お休みした回は、公式LINEで都合のよい日時を選ぶと、その時間に合わせて活動の動画が届く「予約参加」で学べます。"],
-    ["自宅でも学習できますか？", "はい。クラブで学んだ内容を動画教材で何度でも見返せます。公式LINEで質問したり、練習動画を送ってアドバイスを受けたりすることもできます。"],
-    ["ギター以外の楽器にも対応していますか？", null],
-    ["体験や見学はできますか？", null],
-    ["途中から入ってもついていけますか？", "はい。追いつき用の自宅学習ページでこれまでの内容を復習し、準備が整ったところでクラブ活動に合流していただきます。"],
-    ["週にどのくらい練習が必要ですか？", "理想は毎日5分ほどです。1日10分を週2〜3回でも上達できます。毎回の課題提出があるので、練習を続けやすい仕組みになっています。"]
+    ["まったくの初心者でも参加できますか？", "はい、大丈夫です。チューニングや構え方から、動画教材と弾きやすいオリジナル楽譜で順番に進めます。"],
+    ["ギターを持っていなくても参加できますか？", "ギターの選び方や購入についてもご相談に乗ります。まずは説明会でお気軽にお尋ねください。"],
+    ["中学生以外でも参加できますか？", "はい。中学生を中心に、幅広い年齢の方にご参加いただけます。対象年齢の詳細は募集概要でお知らせします。"],
+    ["親子で参加することはできますか？", "はい、親子での受講に対応しています。ご家族で参加される方向けの家族割もあります。お子さまだけ、保護者の方だけのご参加ももちろん歓迎です。"],
+    ["クラブ会を欠席した場合はどうなりますか？", "会場に来られない日はZoomで参加できます。欠席した回を録画で学べる仕組みも用意します。新しい提供方法は決まり次第お知らせします。"],
+    ["自宅でどのくらい練習すればよいですか？", "1回5分以上の練習を、週3回以上続けることを目安にしてください。これは成果保証の条件でもあります。毎日少しずつ触れると、さらに上達しやすくなります。"],
+    ["成果保証にはどのような条件がありますか？", "1回5分以上の練習を、週3回以上続けていただくことが条件です。条件を満たしていれば、クラブ会に参加できない日が続いても対象になります。3ヶ月で5曲以上弾けるようにならなかった場合は返金します。"],
+    ["途中から入部することはできますか？", null],
+    ["入部前に活動を見学できますか？", "はい。発表会やクラブ会の見学日を予定しています。日程は「説明会・見学会」の欄でお知らせします。"],
+    ["月額会費以外に必要な費用はありますか？", "年間保険料1,200円が必要です。イベント参加費など、そのほかの費用は決まり次第お知らせします。"],
+    ["オンライン説明会はどのように参加しますか？", null]
   ]
 };
 </script>
 
-<!-- 共通アイコン・モチーフ -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
     <symbol id="i-sprout" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8"/><path d="M12 13C12 9 9.5 7 5 7c0 4 2.5 6 7 6z"/><path d="M12 11c0-3.5 2.5-6 7-6 0 4-2.5 6-7 6z"/></g></symbol>
     <symbol id="i-person" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/></g></symbol>
     <symbol id="i-family" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="7.5" r="3"/><circle cx="17" cy="10" r="2.3"/><path d="M3.5 20c.8-3.6 3-5.5 5.5-5.5s4.7 1.9 5.5 5.5"/><path d="M15 15.2c.6-.4 1.3-.6 2-.6 2 0 3.5 1.6 4 4.4"/></g></symbol>
-    <symbol id="i-note" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2.5 19c.7-3.2 2.8-5 5.5-5s4.8 1.8 5.5 5M13.5 14.3c.8-.2 1.6-.3 2.5-.3 2.7 0 4.8 1.8 5.5 5"/></g></symbol>
     <symbol id="i-video" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></g></symbol>
     <symbol id="i-score" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></g></symbol>
     <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></g></symbol>
     <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/></g></symbol>
-    <symbol id="i-guitar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 10l6-6M18 2l4 4"/><path d="M11.5 9.5c-1.6-1.6-4.4-1.2-5.6.6-.4.7-1.3 1.1-2.1 1.3-1.7.4-2.3 2.6-1 4.1l5.7 5.7c1.5 1.3 3.7.7 4.1-1 .2-.8.6-1.7 1.3-2.1 1.8-1.2 2.2-4 .6-5.6z"/><circle cx="9.5" cy="14.5" r="1.5"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="6" width="13" height="12" rx="2"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z"/></g></symbol>
+    <symbol id="i-replay" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 108-8 8 8 0 00-6 2.7"/><path d="M4 3v4h4"/><path d="M10.5 9l4 3-4 3z"/></g></symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
-    <symbol id="i-swap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h15M15 4l4 4-4 4"/><path d="M20 16H5M9 12l-4 4 4 4"/></g></symbol>
+    <symbol id="i-guitar" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 10l6-6M18 2l4 4"/><path d="M11.5 9.5c-1.6-1.6-4.4-1.2-5.6.6-.4.7-1.3 1.1-2.1 1.3-1.7.4-2.3 2.6-1 4.1l5.7 5.7c1.5 1.3 3.7.7 4.1-1 .2-.8.6-1.7 1.3-2.1 1.8-1.2 2.2-4 .6-5.6z"/><circle cx="9.5" cy="14.5" r="1.5"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5.5c0 4.5-3 8-7 9.5-4-1.5-7-5-7-9.5V6z"/><path d="M8.8 12l2.2 2.2 4.4-4.4"/></g></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 21h8M9 2.5l3 3.5 3-3.5"/></g></symbol>
     <symbol id="m-ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="none" stroke="#087CB8" stroke-width="2.4" stroke-dasharray="96 180.5" transform="rotate(140 50 50)" opacity=".45"/><circle cx="50" cy="50" r="44" fill="none" stroke="#EAC34F" stroke-width="2.4" stroke-dasharray="46 230.5" transform="rotate(-78 50 50)"/><circle cx="50" cy="6" r="3" fill="#EAC34F"/></symbol>
   </defs>
 </svg>
@@ -98,11 +154,11 @@ window.SITE = {
     <nav class="gnav" id="gnav" aria-label="メインメニュー">
       <ul>
         <li><a href="#about">クラブについて</a></li>
-        <li><a href="#method">学びの特徴</a></li>
-        <li><a href="#family">親子受講</a></li>
-        <li><a href="#info">募集概要</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a class="btn btn-main" href="#entry" data-cta="header">申し込む</a></li>
+        <li><a href="#results">学習成果</a></li>
+        <li><a href="#system">学習サービス</a></li>
+        <li><a href="#info" data-track="nav-info">募集概要・会費</a></li>
+        <li><a href="#faq">よくあるご質問</a></li>
+        <li><a class="btn btn-main" href="#schedule" data-cta="header" data-cta-type="session"><svg class="ic-cal"><use href="#i-cal"/></svg><span>説明会・見学会</span></a></li>
       </ul>
     </nav>
   </div>
@@ -110,150 +166,249 @@ window.SITE = {
 
 <main id="main">
 
-<!-- ============ 01 ファーストビュー（A案の安心感＋B案の写真＋C案の構成） ============ -->
+<!-- ================= PART 01 ================= -->
+
+<!-- 01 MAIN VISUAL -->
 <section class="fv" id="top" aria-labelledby="fv-title">
   <div class="container">
     <div class="fv-bg" aria-hidden="true"></div>
     <div class="fv-grid">
       <div class="fv-head">
-        <p class="recruit"><span class="yr"><span data-cfg="year">2027</span><small>年度</small></span><span class="term">第<b data-cfg="term">4</b>期生募集</span></p>
+        <p class="recruit"><span class="yr"><span data-cfg="year">2027</span><small>年度</small></span><span class="term">第<b data-cfg="term">4</b>期生募集</span><span class="cap">定員<b data-cfg="capacity">35</b>名</span></p>
         <h1 class="catch" id="fv-title"><span class="nowrap"><span class="mark">弾ける喜び</span>を、</span><br><span class="nowrap">一生の楽しみに。</span></h1>
       </div>
       <div class="fv-visual">
         <svg class="motif motif-ring ring" aria-hidden="true"><use href="#m-ring"/></svg>
-        <div class="ph main" data-label="写真：ギターを弾いて笑顔の生徒（横長・明るい室内）"></div>
+        <div class="ph main" data-label="写真：ギターを弾いて笑顔の生徒（体育館・明るい色調）"></div>
         <div class="ph inset" data-label="写真：演奏する手元"></div>
+        <p class="fv-result"><span class="k">初心者から</span><span class="v"><b>3</b>ヶ月で<b>5</b>曲以上</span><span class="s">成果保証つき<sup>※</sup></span></p>
       </div>
       <div class="fv-body">
-        <p class="subcatch">ギターをもっと身近に、もっと楽しく。</p>
-        <p>はじめての方でも、基礎から楽しく学べる名古屋ギタークラブ。中学生を中心に、親子でも、幅広い世代の方が音楽を楽しめる場所です。</p>
+        <p>充実した学習環境と成果保証で、ギターのある毎日をサポートします。</p>
         <ul class="features">
-          <li><span class="ic"><svg><use href="#i-sprout"/></svg></span><b>初心者歓迎</b><span>基礎から一歩ずつ</span></li>
-          <li><span class="ic"><svg><use href="#i-person"/></svg></span><b>中学生中心</b><span>幅広い世代も参加</span></li>
-          <li><span class="ic"><svg><use href="#i-family"/></svg></span><b>親子受講対応</b><span>一緒に学べる</span></li>
+          <li><span class="ic"><svg><use href="#i-sprout"/></svg></span><b>初心者歓迎</b></li>
+          <li><span class="ic"><svg><use href="#i-person"/></svg></span><b>中学生中心</b></li>
+          <li><span class="ic"><svg><use href="#i-family"/></svg></span><b>親子受講対応</b></li>
         </ul>
+        <p class="note fv-note">※成果保証は、1回5分以上の練習を週3回以上続けた方が対象です。<a href="#guarantee">詳しくはこちら</a></p>
       </div>
-      <div class="fv-cta btns">
-        <a class="btn btn-main" href="#info" data-cta="fv-info"><span>第<span data-cfg="term">4</span>期生の募集概要を見る</span><svg class="arr"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-sub" href="#about" data-cta="fv-about">クラブについて知る</a>
+      <div class="fv-cta">
+        <a class="next-event" href="#schedule" id="fv-next" data-cta="fv-next" data-cta-type="session" hidden></a>
+        <div class="btns">
+          <a class="btn btn-main" href="#schedule" data-cta="fv-main" data-cta-type="session"><svg class="ic-cal"><use href="#i-cal"/></svg><span>無料説明会・見学会に参加する</span></a>
+          <a class="btn btn-sub" href="#info" data-cta="fv-info" data-track="nav-info"><span>第<span data-cfg="term">4</span>期生の募集概要を見る</span></a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ 02 名古屋ギタークラブとは？（余白を活かした理念紹介） ============ -->
+<!-- 02 NEWS & MEDIA -->
+<section class="news" id="news" aria-label="お知らせ・メディア掲載">
+  <div class="container news-grid">
+    <div class="news-col">
+      <p class="label">News</p>
+      <ul class="news-list" id="news-list">
+        <li><time>2026.12</time><span>2027年度 第<span data-cfg="term">4</span>期生の募集を開始しました。</span></li>
+      </ul>
+    </div>
+    <div class="media fade">
+      <p class="label">Media</p>
+      <div class="media-item">
+        <span class="ic"><svg><use href="#i-tv"/></svg></span>
+        <div>
+          <p class="media-title">テレビで紹介されました</p>
+          <p>2025年11月19日放送「ドデスカ+」の特集で、なごや土日クラブ活動の一例として紹介され、代表のインタビューが放映されました。</p>
+          <a class="media-link" href="#teacher-media">放送の映像を見る</a>
+          <span class="todo">TODO：放送映像・番組名の掲載許諾を確認</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 ABOUT -->
 <section class="about" id="about" aria-labelledby="about-title">
   <svg class="motif motif-waves waves" viewBox="0 0 1200 180" preserveAspectRatio="none" aria-hidden="true">
     <path d="M0 120 C200 60 380 160 600 110 S1000 40 1200 90"/><path d="M0 135 C200 75 380 175 600 125 S1000 55 1200 105"/><path d="M0 150 C200 90 380 190 600 140 S1000 70 1200 120"/>
   </svg>
   <div class="container about-grid">
-    <div class="fade">
-      <div class="about-mark">
-        <img src="images/logo-square.png" alt="名古屋ギタークラブ" width="120" height="122" loading="lazy">
-        <div><p class="lwm">Life<br>with <em>Music</em></p><p class="lwm-sub">音楽を生涯の趣味に</p></div>
-      </div>
-      <h2 class="h2" id="about-title">音楽を、<br>生涯楽しめる趣味に。</h2>
+    <div class="about-visual fade">
       <div class="ph about-photo" data-label="写真：講師が生徒に教えている様子"></div>
+      <div class="about-sign"><img src="images/logo-symbol.png" alt="" width="48" height="47" loading="lazy"><p class="lwm">Life with <em>Music</em></p></div>
     </div>
     <div class="text-col fade">
+      <p class="label">About</p>
+      <h2 class="h2" id="about-title">音楽を、<br>生涯楽しめる趣味に。</h2>
       <p class="lead">名古屋ギタークラブは、ギターを「弾けるようになる」ことはもちろん、その先も<strong>自分で音楽を楽しみ続けられる</strong>ようになることを大切にしているクラブです。</p>
-      <p>好きな曲を弾けた喜び、少しずつ上達していく実感。その積み重ねが、大人になっても続く一生の趣味になると考えています。</p>
+      <p>短い期間で曲が弾けるようになることは、ゴールではなく最初の成功体験。好きな曲を弾けた喜びの積み重ねが、大人になっても続く一生の趣味になると考えています。</p>
       <ul class="who">
-        <li><b>中学生</b>を中心に</li>
-        <li><b>親子</b>でも一緒に</li>
-        <li><b>幅広い世代</b>が参加</li>
+        <li><b>はじめて</b>から始められる</li>
+        <li><b>中学生</b>を中心に幅広い世代</li>
+        <li><b>親子</b>でも学べる</li>
       </ul>
-      <p class="note" style="margin-top:12px">対象年齢・参加条件は募集概要でご案内します。<span class="tbd">調整中</span></p>
     </div>
   </div>
 </section>
 
-<!-- ============ 03 ギターが弾けるようになる仕組み（学習ステップ図解） ============ -->
+<!-- 04 REAL RESULTS -->
+<section class="results bg-pale" id="results" aria-labelledby="results-title">
+  <div class="container">
+    <div class="results-head fade">
+      <div>
+        <p class="label">Real results</p>
+        <h2 class="h2" id="results-title">はじめてのギターから、<br>たくさんの名曲へ。</h2>
+        <p>2025年11月に活動を始めたクラブ生は、2026年3月までの5ヶ月間で13曲を演奏できるようになりました。最新のヒット曲から長く歌い継がれる名曲まで、弾きたい曲を選んでいます。</p>
+      </div>
+      <dl class="bignum">
+        <div><dt>活動期間</dt><dd><b>5</b>ヶ月</dd></div>
+        <div class="gold"><dt>演奏した曲</dt><dd><b>13</b>曲</dd></div>
+      </dl>
+    </div>
+    <ul class="songs songs-inline fade" aria-label="演奏した曲の例">
+      <li>ダーリン<small>Mrs. GREEN APPLE</small></li><li>ライラック<small>Mrs. GREEN APPLE</small></li><li>マリーゴールド<small>あいみょん</small></li><li>小さな恋のうた<small>MONGOL800</small></li><li>残酷な天使のテーゼ<small>高橋洋子</small></li>
+    </ul>
+    <div class="videos fade">
+      <figure><button class="yt" data-yt="Rx5WG8u7rss" aria-label="動画を再生：クラブ生の演奏（2026年3月）"><span class="play"></span></button><figcaption>クラブ生の演奏（2026年3月）</figcaption></figure>
+      <figure><button class="yt" data-yt="Zvr5BEfO9h4" aria-label="動画を再生：クラブ生の演奏 2（2026年3月）"><span class="play"></span></button><figcaption>クラブ生の演奏 2（2026年3月）</figcaption></figure>
+      <figure><button class="yt" data-yt="hCti3YL74jo" aria-label="動画を再生：初心者から始めた高校生Nさんの成長記録"><span class="play"></span></button><figcaption>初心者から習い始めた高校生Nさんの成長記録</figcaption></figure>
+    </div>
+    <p class="note fade">掲載している曲数・動画は、上記の期間に活動したクラブ生の実績です。上達のペースには個人差があります。<span class="todo">TODO：動画の掲載許諾（出演者）を確認</span></p>
+    <div class="section-cta fade"><a class="btn btn-main" href="#schedule" data-cta="after-results" data-cta-type="session"><svg class="ic-cal"><use href="#i-cal"/></svg><span>無料説明会・見学会に参加する</span></a></div>
+  </div>
+</section>
+
+<!-- ================= PART 02 ================= -->
+
+<!-- 05 HOW YOU LEARN -->
 <section class="method" id="method" aria-labelledby="method-title">
   <div class="container method-grid">
     <div class="method-intro fade">
-      <p class="label">5 Steps</p>
-      <h2 class="h2" id="method-title">はじめてでも、<br>弾ける喜びを。</h2>
-      <p>ギターに触るのがはじめての方も、一歩ずつ。早い段階から「曲が弾けた！」を味わいながら、できることを増やしていきます。</p>
-      <div class="ph" data-label="写真：オリジナル楽譜と動画教材を使って練習"></div>
+      <p class="label">How you learn</p>
+      <h2 class="h2" id="method-title">好きな曲が、<br>弾ける曲に<br>変わっていく。</h2>
+      <p>はじめてギターに触る方も、一歩ずつ。早い段階で「弾けた！」を味わいながら、弾ける曲を増やしていきます。</p>
+      <div class="ph" data-label="写真：オリジナル楽譜を見ながら練習"></div>
     </div>
     <div class="fade">
       <ol class="timeline">
-        <li class="t-step">
-          <span class="t-num"><small>STEP</small><b>01</b></span>
-          <div class="t-body"><h3 class="h3">ギターの扱い方を知る</h3><p>チューニング、姿勢、構え方、ピックの持ち方から始めます。</p></div>
-        </li>
-        <li class="t-step">
-          <span class="t-num"><small>STEP</small><b>02</b></span>
-          <div class="t-body"><h3 class="h3">はじめての弾き方を学ぶ</h3><p>初心者でも弾きやすいように作ったオリジナル楽譜と動画教材で練習します。</p></div>
-        </li>
-        <li class="t-step focus">
-          <span class="t-num"><small>STEP</small><b>03</b></span>
-          <div class="t-body">
-            <span class="tag-first">はじめての1曲</span>
-            <h3 class="h3">早い段階で、1曲弾いてみる</h3>
-            <div class="ph" data-label="写真：はじめて1曲弾けた瞬間の笑顔"></div>
-            <p>まずはよく知っている曲から。「弾けた！」という喜びが、次の練習の楽しみになります。</p>
-            <ul class="songs"><li>Happy Birthday To You</li><li>マリーゴールド<small>あいみょん</small></li></ul>
-          </div>
-        </li>
-        <li class="t-step">
-          <span class="t-num"><small>STEP</small><b>04</b></span>
-          <div class="t-body"><h3 class="h3">弾ける曲と技術を増やす</h3><p>段階ごとに曲のレベルを上げていきます。</p>
-            <ul class="songs"><li>小さな恋のうた<small>MONGOL800</small></li><li>怪獣の花唄<small>Vaundy</small></li><li>ライラック<small>Mrs. GREEN APPLE</small></li></ul></div>
-        </li>
-        <li class="t-step goal">
-          <span class="t-num"><small>GOAL</small><b>05</b></span>
-          <div class="t-body"><span class="goal-tag">LIFE WITH MUSIC</span><h3 class="h3">自分で音楽を楽しむ</h3><p>好きな曲を自分で練習したり、仲間と合わせたり。音楽が、自分の一生の趣味になります。</p></div>
-        </li>
+        <li class="t-step"><span class="t-num"><small>STEP</small><b>01</b></span><div class="t-body"><h3 class="h3">ギターの扱い方を知る</h3><p>チューニング、姿勢、構え方、ピックの持ち方から始めます。</p></div></li>
+        <li class="t-step"><span class="t-num"><small>STEP</small><b>02</b></span><div class="t-body"><h3 class="h3">はじめての弾き方を学ぶ</h3><p>初心者でも弾きやすいオリジナル楽譜と動画教材で練習します。</p></div></li>
+        <li class="t-step focus"><span class="t-num"><small>STEP</small><b>03</b></span><div class="t-body"><span class="tag-first">はじめての1曲</span><h3 class="h3">早い段階で、1曲弾いてみる</h3><p>よく知っている曲から。「弾けた！」という喜びが、次の練習の楽しみになります。</p></div></li>
+        <li class="t-step"><span class="t-num"><small>STEP</small><b>04</b></span><div class="t-body"><h3 class="h3">弾ける曲と技術を増やす</h3><p>難易度を少しずつ上げながら、レパートリーを広げていきます。</p></div></li>
+        <li class="t-step goal"><span class="t-num"><small>GOAL</small><b>05</b></span><div class="t-body"><span class="goal-tag">LIFE WITH MUSIC</span><h3 class="h3">自分で音楽を楽しむ</h3><p>好きな曲を自分で練習したり、仲間と合わせたり。音楽が一生の趣味になります。</p></div></li>
       </ol>
-      <p class="note">掲載曲は2026年度の例です。<span class="tbd">要確認：段階ごとの期間の目安を載せるか</span></p>
     </div>
   </div>
-</section>
-
-<!-- ============ 上達を支える仕組み（写真＋区切り線のリスト） ============ -->
-<section class="support" id="support" aria-labelledby="support-title">
-  <div class="container support-grid">
-    <div class="support-head fade">
-      <h2 class="h2" id="support-title">クラブの時間も、<br>家での練習も。</h2>
-      <p>名古屋ギタークラブには、上達を支える4つの仕組みがあります。クラブで教わったことを、家でも同じ教材で復習できます。</p>
-      <div class="ph support-photo" data-label="写真：クラブ活動の様子（会場全体）"></div>
-    </div>
-    <div class="fade">
-      <ul class="support-list">
-        <li><span class="ic"><svg><use href="#i-note"/></svg></span><div><h3 class="h3">クラブ活動</h3><p>講師から直接教わり、みんなと一緒に演奏します。</p></div></li>
-        <li><span class="ic"><svg><use href="#i-video"/></svg></span><div><h3 class="h3">動画教材</h3><p>クラブで学んだ内容を、家で何度でも見返せます。</p></div></li>
-        <li><span class="ic"><svg><use href="#i-score"/></svg></span><div><h3 class="h3">オリジナル楽譜</h3><p>はじめてでも弾きやすく作った楽譜とPDF教材を使います。</p></div></li>
-        <li><span class="ic"><svg><use href="#i-chat"/></svg></span><div><h3 class="h3">自宅練習サポート</h3><p>公式LINEでいつでも質問OK。練習動画を送ると、講師からアドバイスが届きます。</p></div></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 04 名古屋ギタークラブの特徴（大きな数字の編集レイアウト） ============ -->
-<section class="reasons" id="features" aria-labelledby="features-title">
-  <div class="container reasons-grid">
-    <div class="sec-head fade">
-      <p class="label">Why us</p>
-      <h2 class="h2" id="features-title">楽しく学び、<br><span class="nowrap">長く続けられる理由。</span></h2>
-      <p>「弾けた！」をくり返しながら、無理なく続けられること。名古屋ギタークラブが大切にしている6つのことです。</p>
-      <div class="btns" style="margin-top:var(--sp-l)">
-        <a class="btn btn-main" href="#info" data-cta="after-features"><span>第<span data-cfg="term">4</span>期生の募集概要を見る</span><svg class="arr"><use href="#i-arrow"/></svg></a>
+  <div class="container">
+    <div class="levels fade" aria-labelledby="levels-title">
+      <div class="levels-head">
+        <h3 class="h3" id="levels-title">難易度別の演奏曲</h3>
+        <p class="note">弾きやすいオリジナル楽譜がある曲の一部です。<span class="todo">TODO：2027年度の正式な曲リスト・難易度分類を確認（現在は2026年度サイトの内容）</span></p>
+      </div>
+      <div class="level-list">
+        <details class="level" open>
+          <summary><span class="stars" aria-label="難易度1">★<i>★★★</i></span><span class="lv">LEVEL 1</span><span class="pick">Happy Birthday To You／マリーゴールド ほか</span></summary>
+          <ul class="songs"><li>Happy Birthday To You</li><li>ルージュの伝言<small>松任谷由実</small></li><li>マリーゴールド<small>あいみょん</small></li></ul>
+        </details>
+        <details class="level">
+          <summary><span class="stars" aria-label="難易度2">★★<i>★★</i></span><span class="lv">LEVEL 2</span><span class="pick">小さな恋のうた／空も飛べるはず ほか</span></summary>
+          <ul class="songs"><li>小さな恋のうた<small>MONGOL800</small></li><li>空も飛べるはず<small>スピッツ</small></li><li>翼をください</li><li>水平線<small>back number</small></li><li>バニーガール<small>AKASAKI</small></li><li>踊り子<small>Vaundy</small></li></ul>
+        </details>
+        <details class="level">
+          <summary><span class="stars" aria-label="難易度3">★★★<i>★</i></span><span class="lv">LEVEL 3</span><span class="pick">怪獣の花唄／残酷な天使のテーゼ ほか</span></summary>
+          <ul class="songs"><li>怪獣の花唄<small>Vaundy</small></li><li>残酷な天使のテーゼ<small>高橋洋子</small></li><li>晩餐歌<small>tuki.</small></li><li>糸<small>中島みゆき</small></li><li>三日月<small>絢香</small></li><li>キセキ<small>GReeeeN</small></li><li>ロビンソン<small>スピッツ</small></li><li>ただ君に晴れ<small>ヨルシカ</small></li><li>栄光の架橋<small>ゆず</small></li><li>クリスマスソング<small>back number</small></li><li>楓<small>スピッツ</small></li><li>君はロックを聴かない<small>あいみょん</small></li><li>うっせぇわ<small>Ado</small></li><li>カントリーロード</li><li>夢の世界を<small>合唱曲</small></li></ul>
+        </details>
+        <details class="level">
+          <summary><span class="stars" aria-label="難易度4">★★★★</span><span class="lv">LEVEL 4</span><span class="pick">ライラック／天体観測 ほか</span></summary>
+          <ul class="songs"><li>ライラック<small>Mrs. GREEN APPLE</small></li><li>天体観測<small>BUMP OF CHICKEN</small></li><li>春の歌<small>スピッツ</small></li><li>群青<small>YOASOBI</small></li><li>さよならエレジー<small>菅田将暉</small></li><li>点描の唄<small>Mrs. GREEN APPLE</small></li><li>Wherever you are<small>ONE OK ROCK</small></li><li>タッチ<small>岩崎良美</small></li><li>ドライフラワー<small>優里</small></li><li>世界中の誰よりきっと<small>中山美穂</small></li></ul>
+        </details>
       </div>
     </div>
-    <ol class="reason-list fade">
-      <li><span class="n">01</span><div><h3 class="h3">はじめての方に合わせた指導</h3><p>構え方やチューニングから。ギターに触ったことがない方を前提に進めます。</p></div></li>
-      <li><span class="n">02</span><div><h3 class="h3">段階的なカリキュラム</h3><p>弾きやすいオリジナル楽譜で、曲のレベルを少しずつ上げていきます。</p></div></li>
-      <li><span class="n">03</span><div><h3 class="h3">家でも同じ教材で学べる</h3><p>動画教材で、クラブで教わったことを何度でも見返せます。</p></div></li>
-      <li><span class="n">04</span><div><h3 class="h3">親子でも学べる</h3><p>お子さまと保護者の方が一緒に始めることもできます。</p></div></li>
-      <li><span class="n">05</span><div><h3 class="h3">続けやすい参加スタイル</h3><p>会場に来られない日はZoomや動画で。自分のペースで続けられます。</p></div></li>
-      <li><span class="n">06</span><div><h3 class="h3">仲間との演奏と発表の場</h3><p>みんなで合わせる楽しさと、ステージで演奏する達成感があります。</p></div></li>
-    </ol>
   </div>
 </section>
 
-<!-- ============ 05 親子で楽しむギター（コラージュ） ============ -->
+<!-- 06 LEARNING SYSTEM -->
+<section class="system" id="system" aria-labelledby="system-title">
+  <div class="container">
+    <div class="sec-head fade">
+      <p class="label">Learning system</p>
+      <h2 class="h2" id="system-title">クラブ会の日だけが、<br>学びの時間では<span class="nowrap">ありません。</span></h2>
+      <p>月2回のクラブ会に加えて、家でも毎日少しずつ学べる5つのサービスが、会費に含まれています。</p>
+    </div>
+    <ol class="svc fade">
+      <li class="svc-club"><span class="n">01</span><span class="ic"><svg><use href="#i-guitar"/></svg></span><h3 class="h3">クラブ会</h3><p>月2回・1回80分。講師から直接教わり、みんなで演奏します。会場でもZoomでも参加できます。</p></li>
+      <li><span class="n">02</span><span class="ic"><svg><use href="#i-video"/></svg></span><h3 class="h3">動画教材</h3><p>クラブ会で学んだことを、家で何度でも見返せます。</p></li>
+      <li><span class="n">03</span><span class="ic"><svg><use href="#i-score"/></svg></span><h3 class="h3">楽譜・PDF教材</h3><p>はじめてでも弾きやすいオリジナル楽譜。コードや弾き方を細かく書いています。</p></li>
+      <li><span class="n">04</span><span class="ic"><svg><use href="#i-chat"/></svg></span><h3 class="h3">自宅学習支援</h3><p>わからないところはいつでも質問OK。練習動画を送ると、講師が添削します。</p></li>
+      <li><span class="n">05</span><span class="ic"><svg><use href="#i-star"/></svg></span><h3 class="h3">イベント出演支援</h3><p>発表会やライブで演奏できるよう、準備をサポートします。</p></li>
+    </ol>
+    <p class="svc-rhythm fade"><span>クラブ会で教わる</span><svg><use href="#i-arrow"/></svg><span>家で動画・楽譜で練習</span><svg><use href="#i-arrow"/></svg><span>質問・添削で解決</span><svg><use href="#i-arrow"/></svg><span>次のクラブ会へ</span></p>
+  </div>
+</section>
+
+<!-- 07 LEARNING APP -->
+<section class="app bg-pale" id="app" aria-labelledby="app-title">
+  <div class="container app-grid">
+    <div class="app-visual fade">
+      <svg class="motif motif-ring ring" aria-hidden="true"><use href="#m-ring"/></svg>
+      <div class="phone" aria-hidden="true"><div class="phone-screen ph" data-label="アプリ画面（スクリーンショット差し替え）"></div></div>
+      <div class="phone phone-2" aria-hidden="true"><div class="phone-screen ph" data-label="アプリ画面 2"></div></div>
+    </div>
+    <div class="fade">
+      <p class="label">Learning app</p>
+      <span class="new-tag">2027年度から</span>
+      <h2 class="h2" id="app-title">いつでも、どこでも、<br>ギターの学びを。</h2>
+      <p class="lead">2027年度は、名古屋ギタークラブ専用の学習アプリを使って学べるようになります。</p>
+      <p>スマートフォンがあれば、自宅でも、ちょっとしたスキマ時間でも、ギターの学習を進められます。クラブ会で教わったことを家で復習し、次のクラブ会につなげる。その毎日の流れを支えます。</p>
+      <ul class="app-points">
+        <li><svg><use href="#i-home"/></svg><span>家で、自分のペースで練習を進められる</span></li>
+        <li><svg><use href="#i-replay"/></svg><span>わからないところを、くり返し確認できる</span></li>
+        <li><svg><use href="#i-phone"/></svg><span>スキマ時間にも、ギターに触れるきっかけに</span></li>
+      </ul>
+      <p class="note">アプリで使える機能の詳細は、決まり次第このページでお知らせします。<span class="todo">TODO：提供中／提供予定の機能一覧・画面写真</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 08 GUARANTEE -->
+<section class="guarantee" id="guarantee" aria-labelledby="guarantee-title">
+  <div class="container">
+    <div class="g-panel fade">
+      <svg class="motif g-waves" viewBox="0 0 600 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110 C120 60 230 140 360 96 S520 50 600 80"/><path d="M0 126 C120 76 230 156 360 112 S520 66 600 96"/></svg>
+      <div class="g-main">
+        <p class="label">Guarantee</p>
+        <h2 class="g-title" id="guarantee-title"><span class="g-num"><b>3</b>ヶ月で<b>5</b>曲以上。</span><span class="g-sub"><span class="nowrap">弾ける喜びを、</span><span class="nowrap">成果保証でサポート。</span></span></h2>
+        <p>はじめての方でも、決められた練習を続けていただければ、3ヶ月で5曲以上弾けるようになることをお約束します。教え方と教材への自信があるからこその制度です。</p>
+      </div>
+      <dl class="g-terms">
+        <div><dt><svg><use href="#i-shield"/></svg>対象</dt><dd>所定の練習条件を満たしている方。クラブ会に参加できない日が続いても対象になります。</dd></div>
+        <div id="g-condition" hidden><dt><svg><use href="#i-sprout"/></svg>練習の条件</dt><dd data-g="condition"></dd></div>
+        <div><dt><svg><use href="#i-chat"/></svg>返金制度</dt><dd><span data-g="refund">成果が出なかった場合の返金制度があります。</span></dd></div>
+      </dl>
+      <p class="note g-note">返金の手続きなど詳しくは、説明会でご案内します。</p>
+    </div>
+    <div class="section-cta fade"><a class="btn btn-main" href="#schedule" data-cta="after-guarantee" data-cta-type="session"><svg class="ic-cal"><use href="#i-cal"/></svg><span>無料説明会・見学会に参加する</span></a></div>
+  </div>
+</section>
+
+<!-- 09 FLEXIBLE LEARNING -->
+<section class="flex-learn bg-pale" id="flexible" aria-labelledby="flex-title">
+  <div class="container flex-grid">
+    <div class="sec-head fade">
+      <p class="label">Flexible learning</p>
+      <h2 class="h2" id="flex-title">忙しい毎日でも、<br>音楽を続けられるように。</h2>
+      <p>部活や塾、お仕事で忙しい日があっても大丈夫。参加の仕方を選びながら、自分のペースで続けられます。</p>
+    </div>
+    <ul class="flex-list fade">
+      <li><span class="ic"><svg><use href="#i-pin"/></svg></span><div><h3 class="h3">会場で参加</h3><p>体育館でのクラブ会に参加し、講師から直接教わります。</p></div></li>
+      <li><span class="ic"><svg><use href="#i-zoom"/></svg></span><div><h3 class="h3">Zoomで参加</h3><p>会場に来られない日も、自宅からリアルタイムで参加できます。</p></div></li>
+      <li><span class="ic"><svg><use href="#i-replay"/></svg></span><div><h3 class="h3">欠席した回は録画で</h3><p>お休みした回の内容も、録画で学べるようにします。新しい提供方法は決まり次第お知らせします。<span class="todo">TODO：録画学習の新しい提供方法</span></p></div></li>
+      <li><span class="ic"><svg><use href="#i-home"/></svg></span><div><h3 class="h3">自宅学習のサポート</h3><p>動画教材・楽譜で練習し、質問や練習動画の添削で講師がサポートします。</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 10 WITH YOUR FAMILY -->
 <section class="family" id="family" aria-labelledby="family-title">
   <div class="container family-grid">
     <div class="collage fade">
@@ -267,97 +422,79 @@ window.SITE = {
       <h2 class="h2" id="family-title">親子で、一緒に<br>音楽を楽しもう。</h2>
       <p>同じ曲を練習して、家で合わせてみる。そんな時間が、家族の新しい楽しみになります。</p>
       <ul class="checks">
-        <li>親子で共通の趣味が持てる</li>
-        <li>一緒に練習する時間を楽しめる</li>
+        <li>家族で共通の趣味が持てる</li>
+        <li>家でも一緒に練習できる</li>
         <li>お互いの上達を感じられる</li>
-        <li>大人になってからでも、楽器は始められる</li>
+        <li>大人になってからでも、ギターは始められる</li>
       </ul>
-      <p class="welcome"><svg><use href="#i-info"/></svg><span>お子さまだけ、大人の方だけのご参加も、もちろん歓迎です。親子受講の制度・料金は募集概要でご案内します。<span class="tbd">調整中</span></span></p>
+      <div class="discount">
+        <p class="discount-title"><span>家族割</span>ご家族で参加すると、会費がお得になります。</p>
+        <dl id="family-rows" hidden></dl>
+        <p class="note" id="family-note">金額と適用条件は、決まり次第お知らせします。</p>
+              </div>
+      <p class="welcome">お子さまだけ、保護者の方だけのご参加も、もちろん歓迎です。</p>
     </div>
   </div>
 </section>
 
-<!-- ============ 06 学びのスタイル（クラブ⇄自宅の図解） ============ -->
-<section class="style" id="style" aria-labelledby="style-title">
-  <div class="container">
-    <div class="sec-head center fade">
-      <p class="label">Learning style</p>
-      <h2 class="h2" id="style-title">クラブでも、自宅でも。</h2>
-      <p>クラブで教わったことを、家で同じ教材を使って練習する。行き来しながら、上達していきます。</p>
+<!-- 11 MUSIC LIFE -->
+<section class="stage" id="stage" aria-labelledby="stage-title">
+  <div class="container stage-grid">
+    <div class="stage-photos fade">
+      <div class="ph s1" data-label="写真：発表会でステージに立つクラブ生"></div>
+      <div class="ph s2" data-label="写真：ライブイベント"></div>
     </div>
-    <div class="flow fade">
-      <div class="flow-panel">
-        <div class="where"><span class="ic"><svg><use href="#i-guitar"/></svg></span><div><small>AT THE CLUB</small><b>クラブで学ぶ</b></div></div>
-        <ul class="flow-items">
-          <li><b>会場でのクラブ活動</b><span class="status on">提供中</span><p>講師から直接教わり、みんなと一緒に演奏します。</p></li>
-          <li><b>Zoomでの参加</b><span class="status on">提供中</span><p>会場に来られない日も、オンラインでリアルタイムに参加できます。</p></li>
-          <li><b>予約参加</b><span class="status on">提供中</span><p>お休みした回は、都合のよい時間に活動の動画が届きます。</p></li>
-        </ul>
-      </div>
-      <div class="flow-link" aria-hidden="true"><svg><use href="#i-swap"/></svg>同じ教材で<br>つながる</div>
-      <div class="flow-panel home">
-        <div class="where"><span class="ic"><svg><use href="#i-home"/></svg></span><div><small>AT HOME</small><b>自宅で練習する</b></div></div>
-        <ul class="flow-items">
-          <li><b>動画教材・オリジナル楽譜</b><span class="status on">提供中</span><p>クラブの内容を、家で何度でも見返せます。</p></li>
-          <li><b>自宅練習サポート</b><span class="status on">提供中</span><p>公式LINEで質問OK。練習動画にアドバイスが届きます。</p></li>
-          <li><b>専用アプリ</b><span class="status soon">提供予定</span><p>練習をもっと続けやすくするアプリを準備しています。<span class="tbd">要確認</span></p></li>
-        </ul>
-      </div>
-    </div>
-    <div class="stage-row fade">
-      <span class="ic"><svg><use href="#i-star"/></svg></span>
-      <div><b>発表の機会</b><span class="status on" style="margin-left:6px">提供中</span><p>NAGOMYUフェスやライブなど、練習の成果をステージで演奏する機会があります。</p></div>
+    <div class="fade">
+      <p class="label">Music life</p>
+      <h2 class="h2" id="stage-title">弾けるようになった、<br>その先へ。</h2>
+      <p>練習の成果を披露する発表会やライブイベントを、定期的に開催しています。ステージで演奏する達成感は、次の曲に挑戦する力になります。</p>
+      <ul class="stage-list">
+        <li><b>発表会</b><span>定期的に開催。家族や仲間の前で、練習した曲を演奏します。</span></li>
+        <li><b>ライブイベント</b><span>ほかの演奏者と一緒に、ステージに立つ機会があります。</span></li>
+      </ul>
+      <p class="note">関連イベント：2026年のNAGOMYUフェス、NAGOMYUライブには、ギタークラブのクラブ生も出演しました。<span class="todo">TODO：写真の掲載許諾（未成年は保護者の許諾）</span></p>
     </div>
   </div>
 </section>
 
-<!-- ============ 07 活動風景（大小のあるギャラリー） ============ -->
-<section class="bg-pale" id="gallery" aria-labelledby="gallery-title">
-  <div class="container">
-    <div class="sec-head fade">
-      <p class="label">Club life</p>
-      <h2 class="h2" id="gallery-title">音楽を楽しむ、<br>日々のひとコマ。</h2>
-    </div>
-    <div class="gallery fade" aria-label="活動写真"><!-- 未成年の写真は掲載許諾を得たものだけ -->
-      <div class="ph w big" data-label="日常の練習風景"></div>
-      <div class="ph tall" data-label="講師による指導"></div>
-      <div class="ph" data-label="仲間との演奏"></div>
-      <div class="ph warm" data-label="親子での活動"></div>
-      <div class="ph w" data-label="発表会・ライブ"></div>
-      <div class="ph" data-label="オンライン学習"></div>
-      <div class="ph sp-w" data-label="演奏する手元"></div>
-    </div>
-    <div class="videos fade">
-      <figure><button class="yt" data-yt="Rx5WG8u7rss" aria-label="動画を再生：クラブ活動での演奏"><span class="play"></span></button><figcaption>クラブ活動での演奏</figcaption></figure>
-      <figure><button class="yt" data-yt="Zvr5BEfO9h4" aria-label="動画を再生：クラブ活動での演奏 2"><span class="play"></span></button><figcaption>クラブ活動での演奏 2</figcaption></figure>
-      <figure><button class="yt" data-yt="hCti3YL74jo" aria-label="動画を再生：初心者から始めたNさんの成長記録"><span class="play"></span></button><figcaption>初心者から始めたNさんの成長記録</figcaption></figure>
-    </div>
-  </div>
-</section>
+<!-- ================= PART 03 ================= -->
 
-<!-- ============ 08 メンバーの声（実際の感想が届くまで枠のみ） ============ -->
-<section id="voice" aria-labelledby="voice-title">
+<!-- 12 VOICES -->
+<section class="voices-sec bg-ivory" id="voice" aria-labelledby="voice-title">
   <div class="container">
     <div class="sec-head fade">
       <p class="label">Voices</p>
-      <h2 class="h2" id="voice-title">メンバーの声</h2>
-      <p class="note">実際のメンバー・保護者の方の感想をいただき次第、掲載します。<span class="tbd">要差し替え</span></p>
+      <h2 class="h2" id="voice-title">クラブ生の声</h2>
+      <p class="note">第1期生のアンケートより（掲載の許可をいただいたもの）。手書きの感想を、句読点のみ補って掲載しています。</p>
     </div>
-    <div class="voices fade">
-      <figure class="voice" style="margin:0"><span class="theme">はじめて曲を弾けたとき</span><blockquote>［メンバーの感想］</blockquote><figcaption class="who"><span class="av"></span><span><b>［お名前・イニシャル］</b>［学年・在籍期間］</span></figcaption></figure>
-      <figure class="voice" style="margin:0"><span class="theme">子どもの変化</span><blockquote>［保護者の方の感想］</blockquote><figcaption class="who"><span class="av"></span><span><b>［保護者さま］</b>［お子さまの学年］</span></figcaption></figure>
-      <figure class="voice" style="margin:0"><span class="theme">親子で参加して</span><blockquote>［親子受講の方の感想］</blockquote><figcaption class="who"><span class="av"></span><span><b>［親子受講の方］</b>［受講期間］</span></figcaption></figure>
+    <div class="voice-grid fade">
+      <figure class="v"><span class="theme">弾けるようになった喜び</span><blockquote>全くギターについて知らなかったのですが、今ではもう何曲も弾けるようになって、音楽について楽しみをいくつも増やせました。</blockquote><figcaption>第1期生</figcaption></figure>
+      <figure class="v"><span class="theme">はじめてでも安心</span><blockquote>分かりやすいがくふがあったおかげで、かんたんにひけるようになれて良かった。先生もやさしかったし、部活でおくれても気まずくならず参加を続けることができて良かったです。</blockquote><figcaption>第1期生</figcaption></figure>
+      <figure class="v"><span class="theme">ギターを弾く楽しさ</span><blockquote>前は、ギターってどんなものかとか、楽しいの？ってかんじだったけど、今はギターを楽しんで、スキマ時間に弾いたりしてます。</blockquote><figcaption>第1期生</figcaption></figure>
+      <figure class="v"><span class="theme">上達の実感</span><blockquote>ギターを弾けるようになり、日に日にどんどん上達して、昔から変わったなと思います。</blockquote><figcaption>第1期生</figcaption></figure>
+      <figure class="v"><span class="theme">教材と発表会</span><blockquote>一人ではなく一緒にする人たちがいて安心できるところ。定期的に発表会があるところ。コードなどひき方が細かく書かれてあるところ。</blockquote><figcaption>第1期生</figcaption></figure>
+      <figure class="v"><span class="theme">音楽がもっと好きに</span><blockquote>ギターを少しひけるようになって、ひきがたりをするようにもなって、より楽器をひくことや歌を歌うことが楽しいと思えた。</blockquote><figcaption>第1期生</figcaption></figure>
     </div>
+    <details class="more-voices fade">
+      <summary>感想をもっと見る</summary>
+      <div class="voice-grid">
+        <figure class="v"><blockquote>ギタークラブは緩く、みんなで楽しくできるのが良かったです。家でやることがなく暇をしていたことが前まではあったけど、ギターを初めてから暇せず楽しく過ごせている。</blockquote><figcaption>第1期生</figcaption></figure>
+        <figure class="v"><blockquote>ゆるくできるからやりやすいです。土曜日のたのしみがふえた。</blockquote><figcaption>第1期生</figcaption></figure>
+      </div>
+    </details>
+    <p class="note fade"><span class="todo">TODO：保護者・親子受講の方の感想を追加／「暇せず」の1件は原文の「初めて」表記を確認／掲載可否欄が写真で一部切れている1件（ゆるく…）の許諾を再確認</span></p>
   </div>
 </section>
 
-<!-- ============ 09 講師紹介・活動実績 ============ -->
-<section class="bg-ivory teacher" id="teacher" aria-labelledby="teacher-title">
+<!-- 13 INSTRUCTORS -->
+<section class="teacher" id="teacher" aria-labelledby="teacher-title">
   <div class="container">
     <div class="teacher-grid">
-      <div class="ph warm teacher-photo fade" data-label="写真：講師（指導している様子）"></div>
       <div class="fade">
-        <p class="label">Teacher</p>
+        <div class="teacher-photo ph warm"><picture><source srcset="images/teacher.webp" type="image/webp"><img src="images/teacher.jpg" alt="ギターを弾きながら歌うみのるん先生" width="790" height="610" decoding="async"></picture></div>
+      </div>
+      <div class="fade">
+        <p class="label">Instructors</p>
         <h2 class="h2" id="teacher-title">一人ひとりに、<br>わかりやすく。</h2>
         <p class="name">みのるん先生</p>
         <p class="kana">上坂 実（うえさか みのる）／名古屋ギタークラブ 代表</p>
@@ -367,70 +504,128 @@ window.SITE = {
           <li>ギター系YouTuber、ロックバンド「魅惑シネマ」のギタリスト</li>
         </ul>
         <p class="philo">保育士として子どもと向き合ってきた経験と、演奏・指導の経験をもとに、楽器と音楽の楽しさをわかりやすく伝えます。</p>
-        <div class="stats">
-          <div><b>14<small style="font-size:.5em">年目</small></b>スクール開校</div>
-          <div><b>150<small style="font-size:.5em">名超</small></b>総受講者数</div>
-          <div><b>6,100<small style="font-size:.5em">人超</small></b>YouTube登録者</div>
-        </div>
-        <p class="note">数値は2026年時点です。<span class="tbd">要確認：最新の数値</span></p>
+        <p class="staff"><svg><use href="#i-users"/></svg><span>2027年度は、講師3名体制で指導します。ほかの指導スタッフのプロフィールは近日掲載します。</span></p>
+        <span class="todo">TODO：指導スタッフ2名のプロフィール・写真／詳しいプロフィールの別ページ</span>
       </div>
     </div>
-    <div class="records">
-      <div class="record fade">
-        <button class="yt" data-yt="YtlbC2rXXtU" data-start="300" aria-label="動画を再生：名古屋の中学校で土日の部活動廃止 課題は？"><span class="play"></span></button>
-        <div><span class="meta">MEDIA</span><h3 class="h3">テレビで紹介されました</h3><p>2025年11月19日放送「ドデスカ+」の特集で、なごや土日クラブ活動の一例として紹介され、代表のインタビューが放映されました。</p></div>
+    <div class="stats fade">
+      <div><b data-stat="years">14</b><small>年目</small><span>スクール開校</span></div>
+      <div><b data-stat="students">150</b><small>名超</small><span>総受講者数</span></div>
+      <div><b data-stat="youtube">6,100</b><small>人以上</small><span>YouTube登録者数</span></div>
+    </div>
+    <p class="note stats-note fade"><span data-stat="asOf">2026年10月時点</span>の数値です。</p>
+    <div class="record fade" id="teacher-media">
+      <button class="yt" data-yt="YtlbC2rXXtU" data-start="300" aria-label="動画を再生：名古屋の中学校で土日の部活動廃止 課題は？（ドデスカ+）"><span class="play"></span></button>
+      <div><span class="meta">MEDIA</span><h3 class="h3">テレビで紹介されました</h3><p>2025年11月19日放送「ドデスカ+」の特集「名古屋の中学校で土日の“部活動”廃止　課題は？」で、なごや土日クラブ活動の一例として紹介され、代表のインタビューが放映されました。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PART 04 ================= -->
+
+<!-- 14 INFORMATION -->
+<section class="info-sec bg-pale" id="info" aria-labelledby="info-title">
+  <div class="container info-grid">
+    <div class="info-side fade">
+      <p class="recruit"><span class="yr"><span data-cfg="year">2027</span><small>年度</small></span><span class="term">第<b data-cfg="term">4</b>期生</span></p>
+      <h2 class="h2" id="info-title">募集概要・会費</h2>
+      <div class="fee">
+        <p class="fee-label">月額会費</p>
+        <p class="fee-num"><b>6,300</b>円</p>
+        <p class="fee-sub">年間保険料 1,200円</p>
       </div>
-      <div class="record fade">
-        <div class="ph warm" style="aspect-ratio:16/9" data-label="写真：NAGOMYUフェス・ライブ"></div>
-        <div><span class="meta">STAGE</span><h3 class="h3">発表会・イベント</h3><p>2026年のNAGOMYUフェスやNAGOMYUライブには、ギタークラブのメンバーも多数出演しました。<span class="tbd">要確認：第3期の実績</span></p></div>
+      <p class="fee-inc-title">会費に含まれるもの</p>
+      <ul class="fee-inc">
+        <li>月2回のクラブ会（会場／Zoom）</li>
+        <li>動画教材</li>
+        <li>楽譜・PDF教材</li>
+        <li>自宅学習支援（質問・練習動画の添削）</li>
+        <li>イベント出演支援</li>
+        <li>専用学習アプリ</li>
+        <li>3ヶ月で5曲以上の成果保証</li>
+      </ul>
+      <span class="todo">TODO：専用学習アプリが会費に含まれるか確認</span>
+    </div>
+    <div class="fade">
+      <div class="info-wrap"><dl class="info" id="info-list"></dl></div>
+      <div class="info-after">
+        <a class="btn btn-main" href="#schedule" data-cta="after-info" data-cta-type="session"><svg class="ic-cal"><use href="#i-cal"/></svg><span>説明会・見学会の日程を見る</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ 10 募集概要（内容は上の設定ブロックから表示） ============ -->
-<section class="bg-pale" id="info" aria-labelledby="info-title">
-  <div class="container" style="max-width:920px">
-    <div class="sec-head center fade">
-      <p class="recruit" style="justify-content:center"><span class="yr"><span data-cfg="year">2027</span><small>年度</small></span><span class="term">第<b data-cfg="term">4</b>期生</span></p>
-      <h2 class="h2" id="info-title">募集概要</h2>
-      <p class="note">「調整中」の項目は、決まり次第お知らせします。</p>
+<!-- 15 SCHEDULE -->
+<section class="schedule" id="schedule" aria-labelledby="schedule-title">
+  <div class="container">
+    <div class="sec-head fade">
+      <p class="label">Schedule</p>
+      <h2 class="h2" id="schedule-title">説明会・見学会</h2>
+      <p>まずは気軽に、クラブのことを知ってください。説明会と見学会、どちらか一方だけのご参加でも大丈夫です。</p>
     </div>
-    <div class="info-wrap fade"><dl class="info" id="info-list"></dl></div>
-    <div class="info-after fade">
-      <a class="btn btn-main" href="#entry" data-cta="after-info"><span>第<span data-cfg="term">4</span>期生募集に申し込む</span><svg class="arr"><use href="#i-arrow"/></svg></a>
-      <a href="#faq" style="font-size:.9rem">よくある質問を見る</a>
+    <div class="feature-event fade" id="feature-event"></div>
+    <ol class="ev-list fade" id="ev-list" aria-label="今後の予定"></ol>
+    <p class="note fade">「予定」の日程は、確定してから申し込みの受付を始めます。</p>
+    <div class="bonus fade" id="bonus" hidden>
+      <p class="bonus-title">説明会ご予約の方への特典</p>
+      <ul id="bonus-list"></ul>
     </div>
+    <div class="recorded fade" id="recorded" hidden>
+      <p><b>録画説明会</b>　ご都合のよい時間に、説明会の録画をご覧いただけます。</p>
+      <a class="btn btn-sub" id="recorded-link" data-cta="recorded" data-cta-type="recorded" target="_blank" rel="noopener">録画説明会について見る</a>
+    </div>
+    <span class="todo">TODO：申し込みURL／各日程の時間・開催形式・会場／録画説明会の公開</span>
   </div>
 </section>
 
-<!-- ============ 11 よくある質問 ============ -->
-<section id="faq" aria-labelledby="faq-title">
+<!-- 16 FAQ -->
+<section class="bg-pale" id="faq" aria-labelledby="faq-title">
   <div class="container">
     <div class="sec-head center fade">
       <p class="label">FAQ</p>
-      <h2 class="h2" id="faq-title">よくある質問</h2>
+      <h2 class="h2" id="faq-title">よくあるご質問</h2>
     </div>
     <div class="faq fade" id="faq-list"></div>
   </div>
 </section>
 
-<!-- ============ 12 最終申し込み ============ -->
-<section class="entry" id="entry" aria-labelledby="entry-title">
+<!-- 17 GET STARTED -->
+<section class="start" id="start" aria-labelledby="start-title">
+  <div class="container">
+    <div class="sec-head center fade">
+      <p class="label">Get started</p>
+      <h2 class="h2" id="start-title">入部までの流れ</h2>
+    </div>
+    <ol class="start-steps fade">
+      <li><span class="sn">STEP 1</span><h3 class="h3">説明会・見学会に申し込む</h3><p>参加費は無料です。</p></li>
+      <li><span class="sn">STEP 2</span><h3 class="h3">クラブについて知る</h3><p>オンライン説明会、録画説明会、活動の見学など、ご都合に合う方法でどうぞ。</p></li>
+      <li><span class="sn">STEP 3</span><h3 class="h3">入部のお申し込み</h3><p>内容に納得いただけたら、正式にお申し込みください。</p></li>
+      <li><span class="sn">STEP 4</span><h3 class="h3">準備・お手続き</h3><p>ギターの準備などは、ご相談しながら進められます。</p></li>
+      <li class="go"><span class="sn">STEP 5</span><h3 class="h3">クラブ活動スタート</h3><p>2027年4月から、第4期生の活動が始まります。</p></li>
+    </ol>
+    <p class="note center fade"><span class="todo">TODO：正式な入部条件・手続き（申込方法、必要書類、支払い方法）</span></p>
+  </div>
+</section>
+
+<!-- 18 JOIN US -->
+<section class="entry" id="join" aria-labelledby="join-title">
   <div class="container entry-grid">
     <div class="entry-photo fade">
       <svg class="motif ring" aria-hidden="true"><use href="#m-ring"/></svg>
       <div class="ph" data-label="写真：ギターを弾く笑顔（ファーストビューと別カット）"></div>
     </div>
     <div class="fade">
-      <h2 class="catch" id="entry-title"><span class="nowrap">音楽のある毎日を、</span><br><span class="nowrap"><span class="mark">ここから。</span></span></h2>
-      <p class="subcatch" style="margin-top:var(--sp-m)">ギターを弾ける喜びを、一生の楽しみに。</p>
-      <p>名古屋ギタークラブで、新しい音楽生活を始めてみませんか？</p>
-      <p class="recruit"><span class="yr"><span data-cfg="year">2027</span><small>年度</small></span><span class="term">第<b data-cfg="term">4</b>期生募集</span></p>
+      <p class="recruit"><span class="yr"><span data-cfg="year">2027</span><small>年度</small></span><span class="term">第<b data-cfg="term">4</b>期生募集</span><span class="cap">定員<b data-cfg="capacity">35</b>名</span></p>
+      <h2 class="catch" id="join-title"><span class="nowrap">音楽のある人生を、</span><br><span class="nowrap"><span class="mark">ここから。</span></span></h2>
+      <ul class="join-points">
+        <li>まずは気軽に、クラブのことを知るところから</li>
+        <li>発表会やクラブ会の見学もできます</li>
+        <li id="join-bonus" hidden>説明会のご予約特典があります</li>
+      </ul>
       <div class="btns">
-        <a class="btn btn-gold" data-href="entryUrl" data-cta="entry" href="#"><span>第<span data-cfg="term">4</span>期生募集に申し込む</span><svg class="arr"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-sub" data-href="contactUrl" data-cta="contact" href="#">募集について問い合わせる</a>
+        <a class="btn btn-main" href="#schedule" data-cta="join" data-cta-type="session" id="join-cta"><svg class="ic-cal"><use href="#i-cal"/></svg><span>無料説明会・見学会に参加する</span></a>
       </div>
+      <p class="line-link" id="line-link" hidden><a href="#" target="_blank" rel="noopener" data-cta="line" data-cta-type="line">公式LINEで問い合わせる</a></p>
     </div>
   </div>
 </section>
@@ -440,71 +635,141 @@ window.SITE = {
 <footer>
   <div class="container">
     <div class="logo-plate"><img src="images/logo-horizontal.png" alt="名古屋ギタークラブ" width="208" height="52" loading="lazy"></div>
-    <p>Life with Music ― 音楽を生涯の趣味に。</p>
+    <p>Life with Music ― 音楽を、生涯楽しめる趣味に。</p>
     <p>&copy; Nagoya Guitar Club</p>
   </div>
 </footer>
 
-<div class="sticky" id="sticky"><a class="btn btn-main" href="#info" data-cta="sticky"><span>第<span data-cfg="term">4</span>期生の募集概要を見る</span><svg class="arr"><use href="#i-arrow"/></svg></a></div>
+<div class="sticky" id="sticky" aria-hidden="true">
+  <a href="#schedule" data-cta="sticky" data-cta-type="session" tabindex="-1">
+    <span class="sticky-ev" id="sticky-ev">説明会・見学会</span>
+    <span class="sticky-btn">日程を見る<svg><use href="#i-arrow"/></svg></span>
+  </a>
+</div>
 
 <script>
 (function(){
-  var S = window.SITE;
-  document.querySelectorAll('[data-cfg]').forEach(function(el){ el.textContent = S[el.dataset.cfg]; });
-  var TBD = '<span class="tbd">調整中</span>';
+  var S = window.SITE, d = document;
+  var preview = /[?&]preview\b/.test(location.search) || S.showTodo;
+  if(preview) d.documentElement.classList.add('preview');
+  var LATER = '<span class="later">決まり次第お知らせします</span>';
   function esc(v){ return String(v).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function todo(t){ return '<span class="todo">TODO：'+esc(t)+'</span>'; }
+  function track(name, params){ if(window.gtag){ gtag('event', name, params||{}); } }
 
-  // 申し込み・問い合わせのリンク（未設定の間は「調整中」）
-  document.querySelectorAll('[data-href]').forEach(function(a){
-    var u = S[a.dataset.href];
-    if(u){ a.href = u; a.target = '_blank'; a.rel = 'noopener'; }
-    else { a.removeAttribute('href'); a.setAttribute('aria-disabled','true'); a.insertAdjacentHTML('beforeend', TBD); }
-  });
+  d.querySelectorAll('[data-cfg]').forEach(function(el){ el.textContent = S[el.dataset.cfg]; });
 
-  // 募集概要
-  document.getElementById('info-list').innerHTML = S.info.map(function(r){
-    return '<div><dt>'+esc(r[0])+'</dt><dd>'+(r[1] ? esc(r[1]) : TBD)+'</dd></div>';
+  // ---------- 日程 ----------
+  var today = new Date(); today.setHours(0,0,0,0);
+  function day(s){ var p = s.split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
+  function inWindow(e){ return (!e.openFrom || day(e.openFrom) <= today) && (!e.openUntil || day(e.openUntil) >= today); }
+  function canApply(e){ return e.status === 'confirmed' && e.url && inWindow(e) && S.recruitStatus !== 'closed'; }
+  var events = S.events.filter(function(e){ return e.visible && day(e.date) >= today; })
+                       .sort(function(a,b){ return day(a.date) - day(b.date); });
+  var apply = events.filter(function(e){ return e.type !== 'start'; });
+  var featured = apply.filter(function(e){ return e.status === 'confirmed'; })
+                      .sort(function(a,b){ return a.priority - b.priority || day(a.date) - day(b.date); })[0] || apply[0];
+  function shortDate(e){ return e.dateLabel.replace(/^(\d+)月(\d+)日/, '$1/$2'); }
+  function stTag(e){ return e.status === 'confirmed' ? '<span class="st on">確定</span>' : '<span class="st plan">予定</span>'; }
+
+  if(featured){
+    var fe = d.getElementById('feature-event');
+    var btn = canApply(featured)
+      ? '<a class="btn btn-gold" href="'+esc(featured.url)+'" target="_blank" rel="noopener" data-cta="schedule-featured" data-cta-type="'+featured.type+'" data-outbound="1"><svg class="ic-cal"><use href="#i-cal"/></svg><span>'+esc(featured.dateLabel)+'の'+esc(featured.name)+'に申し込む</span></a>'
+      : '<p class="soon">申し込みの受付開始まで、もうしばらくお待ちください。</p>'+todo('申し込みURL（events の url）');
+    fe.innerHTML = '<p class="fe-kicker">NEXT</p><div class="fe-body"><p class="fe-date"><svg><use href="#i-cal"/></svg>'+esc(featured.dateLabel)+(featured.time?' '+esc(featured.time):'')+'</p>'+
+      '<p class="fe-name">'+esc(featured.name)+stTag(featured)+'</p>'+
+      '<p class="fe-meta">'+(featured.format?esc(featured.format):'開催形式・時間は決まり次第お知らせします')+'</p></div><div class="fe-act">'+btn+'</div>';
+    var nx = d.getElementById('fv-next');
+    nx.innerHTML = '<span class="k">NEXT</span><span>'+esc(featured.dateLabel)+' '+esc(featured.name)+'</span><svg><use href="#i-arrow"/></svg>';
+    nx.hidden = false;
+    d.getElementById('sticky-ev').innerHTML = '<small>次回</small>'+esc(shortDate(featured))+' '+esc(featured.name);
+    d.getElementById('news-list').insertAdjacentHTML('beforeend','<li><time>2026.12</time><span>'+esc(featured.dateLabel)+'に'+esc(featured.name)+'を開催します。<a href="#schedule">詳しく見る</a></span></li>');
+  }
+  d.getElementById('ev-list').innerHTML = events.filter(function(e){ return e !== featured; }).map(function(e){
+    var act = e.type === 'start' ? '' : (canApply(e)
+      ? '<a class="ev-apply" href="'+esc(e.url)+'" target="_blank" rel="noopener" data-cta="schedule-list" data-cta-type="'+e.type+'" data-outbound="1">申し込む</a>'
+      : (e.status === 'tentative' ? '<span class="ev-wait">日程確定後に受付</span>' : '<span class="ev-wait">受付準備中</span>'));
+    return '<li class="ev '+(e.type==='start'?'is-start':'')+'"><span class="ev-date">'+esc(e.dateLabel)+'</span><span class="ev-name">'+esc(e.name)+stTag(e)+'</span>'+act+'</li>';
   }).join('');
 
-  // よくある質問
-  document.getElementById('faq-list').innerHTML = S.faq.map(function(r){
-    return '<details><summary>'+esc(r[0])+'</summary><div class="a">'+(r[1] ? esc(r[1]) : '回答を準備中です。'+TBD)+'</div></details>';
+  // ---------- 特典・録画説明会・LINE ----------
+  if(S.bonus.confirmed){
+    d.getElementById('bonus-list').innerHTML = S.bonus.items.map(function(t){ return '<li>'+esc(t)+'</li>'; }).join('');
+    d.getElementById('bonus').hidden = false; d.getElementById('join-bonus').hidden = false;
+  }
+  if(S.recordedSession.visible && S.recordedSession.url){
+    d.getElementById('recorded-link').href = S.recordedSession.url; d.getElementById('recorded').hidden = false;
+  }
+  if(S.lineUrl){ var ll = d.getElementById('line-link'); ll.querySelector('a').href = S.lineUrl; ll.hidden = false; }
+
+  // ---------- 成果保証・家族割・実績 ----------
+  if(S.guarantee.confirmed){
+    d.querySelector('[data-g="condition"]').textContent = S.guarantee.condition;
+    d.getElementById('g-condition').hidden = false;
+    d.querySelector('[data-g="refund"]').textContent = S.guarantee.refund;
+  }
+  if(S.familyDiscount.confirmed){
+    var fr = d.getElementById('family-rows');
+    fr.innerHTML = S.familyDiscount.rows.map(function(r){ return '<div><dt>'+esc(r[0])+'</dt><dd>'+esc(r[1])+'</dd></div>'; }).join('');
+    fr.hidden = false; d.getElementById('family-note').textContent = S.familyDiscount.note;
+  }
+  d.querySelectorAll('[data-stat]').forEach(function(el){ el.textContent = S.stats[el.dataset.stat]; });
+
+  // ---------- 募集概要・FAQ ----------
+  d.getElementById('info-list').innerHTML = S.info.map(function(r){
+    return '<div><dt>'+esc(r[0])+'</dt><dd>'+(r[1] ? esc(r[1]) : LATER+todo(r[0]))+'</dd></div>';
+  }).join('');
+  d.getElementById('faq-list').innerHTML = S.faq.filter(function(r){ return r[1] || preview; }).map(function(r){
+    return '<details'+(r[1]?'':' class="todo-faq"')+'><summary>'+esc(r[0])+'</summary><div class="a">'+(r[1] ? esc(r[1]) : todo('回答'))+'</div></details>';
   }).join('');
 
-  // YouTube：タップするまで読み込まない（自動で音は出ません）
-  document.querySelectorAll('.yt').forEach(function(b){
+  // ---------- YouTube：タップするまで読み込まない ----------
+  d.querySelectorAll('.yt').forEach(function(b){
     var id = b.dataset.yt;
-    b.insertAdjacentHTML('afterbegin','<img loading="lazy" alt="" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg">');
+    b.insertAdjacentHTML('afterbegin','<img loading="lazy" alt="" width="480" height="360" src="https://i.ytimg.com/vi/'+id+'/hqdefault.jpg">');
     b.addEventListener('click',function(){
       var st = b.dataset.start ? '&start='+b.dataset.start : '';
       b.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1'+st+'" title="'+esc(b.getAttribute('aria-label'))+'" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+      track('video_play',{video_id:id});
     },{once:true});
   });
 
-  var btn = document.querySelector('.menu-btn'), nav = document.getElementById('gnav');
-  function setMenu(o){ nav.classList.toggle('open',o); btn.setAttribute('aria-expanded',o); btn.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く'); }
-  btn.addEventListener('click',function(){ setMenu(!nav.classList.contains('open')); });
+  // ---------- メニュー ----------
+  var mb = d.querySelector('.menu-btn'), nav = d.getElementById('gnav');
+  function setMenu(o){ nav.classList.toggle('open',o); mb.setAttribute('aria-expanded',o); mb.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く'); }
+  mb.addEventListener('click',function(){ setMenu(!nav.classList.contains('open')); });
   nav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ setMenu(false); }); });
+  d.addEventListener('keydown',function(e){ if(e.key==='Escape' && nav.classList.contains('open')){ setMenu(false); mb.focus(); } });
 
+  // ---------- フェードイン・固定CTA ----------
+  var sticky = d.getElementById('sticky');
   if('IntersectionObserver' in window){
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{rootMargin:'0px 0px -8% 0px'});
-    document.querySelectorAll('.fade').forEach(function(el){ io.observe(el); });
-
-    // 固定CTA：ファーストビューやページ内のボタンが見えている間は隠す（二重に見えないように）
-    var sticky = document.getElementById('sticky'), seen = new Set();
-    var watch = [document.getElementById('top')].concat([].slice.call(document.querySelectorAll('main .btn[data-cta], #entry')));
+    d.querySelectorAll('.fade').forEach(function(el){ io.observe(el); });
+    // 通常のCTA・日程・最終CTA・フッターが見えている間は固定CTAを隠す
+    var seen = new Set();
+    var watch = [d.getElementById('top'), d.getElementById('schedule'), d.getElementById('join'), d.querySelector('footer')]
+      .concat([].slice.call(d.querySelectorAll('main .btn[data-cta]')));
     var io2 = new IntersectionObserver(function(es){
       es.forEach(function(e){ e.isIntersecting ? seen.add(e.target) : seen.delete(e.target); });
-      sticky.classList.toggle('show', seen.size === 0);
+      var show = seen.size === 0 && !nav.classList.contains('open');
+      sticky.classList.toggle('show', show); sticky.setAttribute('aria-hidden', !show);
+      sticky.querySelector('a').tabIndex = show ? 0 : -1;
+      d.body.classList.toggle('has-sticky', show);
     });
     watch.forEach(function(el){ io2.observe(el); });
   } else {
-    document.querySelectorAll('.fade').forEach(function(el){ el.classList.add('in'); });
+    d.querySelectorAll('.fade').forEach(function(el){ el.classList.add('in'); });
   }
 
-  document.addEventListener('click',function(e){
-    var a = e.target.closest('[data-cta]'); if(!a) return;
-    if(window.gtag){ gtag('event','cta_click',{cta_position:a.dataset.cta}); }
+  // ---------- 計測（GA4などを設置したときに送信） ----------
+  // cta_click：ボタンのクリック（申し込み完了ではありません）／outbound_form：申し込みページへの遷移
+  d.addEventListener('click',function(e){
+    var a = e.target.closest('[data-cta],[data-track]'); if(!a) return;
+    if(a.dataset.cta) track('cta_click',{cta_position:a.dataset.cta, cta_type:a.dataset.ctaType||''});
+    if(a.dataset.outbound) track('outbound_form',{cta_position:a.dataset.cta, cta_type:a.dataset.ctaType||''});
+    if(a.dataset.track === 'nav-info') track('view_info',{from:a.dataset.cta||'nav'});
   });
 })();
 </script>
