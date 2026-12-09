@@ -851,3 +851,8 @@ body.has-sticky{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 .cta-sub [data-next]{display:block;color:var(--deep-navy);font-weight:600}
 .fe-act .btn{width:100%;padding:0 14px;gap:8px}.btn[data-reserve],.fe-act .btn{white-space:nowrap}@media(max-width:359px){.btn[data-reserve]{font-size:.92rem;padding:0 12px}}
 .pr .h2{font-size:clamp(1.5rem,6.2vw,2.25rem)}
+/* 連絡先（2026-12-09） */
+.contact-mail{margin-top:var(--sp-s);font-size:.875rem;color:var(--c-text-sub,#45607C)}
+.contact-mail a,footer a{color:inherit;text-decoration:underline;text-underline-offset:2px;word-break:break-all}
+.fv-visual .ph.main img{object-position:50% 60%}
+.contact-mail a,footer a{white-space:nowrap;word-break:normal}
