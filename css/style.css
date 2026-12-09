@@ -756,3 +756,98 @@ footer{padding-bottom:48px}
 .teacher .stats small{font-size:.78rem}
 [hidden]{display:none!important}
 @media(min-width:900px){.fv-cta .btns{flex-direction:column;align-items:stretch;max-width:460px}.fv-cta .next-event{max-width:460px}}
+
+/* =====================================================================
+   追加改善（2026-12-09）：PR動画・予約CTA・アコギ/エレキ・家族割・募集要項
+   ===================================================================== */
+/* 予約CTA */
+.cta-sub{margin:6px 0 0;font-size:.78rem;color:var(--sub);text-align:center;line-height:1.6;flex-basis:100%}
+.btns .cta-sub{margin:-4px 0 4px}
+.section-cta{flex-direction:column;align-items:center}
+.text-link{font-size:.9rem;font-weight:600}
+.gnav .btn{gap:8px}
+.gnav .btn .arr{display:none}
+@media(min-width:1000px) and (max-width:1199px){.gnav ul{gap:18px}.gnav a{font-size:.84rem}}
+
+/* FV：特徴4つ（2×2） */
+.fv .features.feat4{grid-template-columns:1fr 1fr;row-gap:0}
+.fv .feat4 li{flex-direction:row;justify-content:flex-start;gap:8px;padding:10px 4px;text-align:left}
+.fv .feat4 li + li{border-left:0}
+.fv .feat4 li:nth-child(even){border-left:1px solid var(--border);padding-left:12px}
+.fv .feat4 li:nth-child(n+3){border-top:1px solid var(--border)}
+.fv .feat4 b{white-space:normal;font-size:.86rem;line-height:1.4}
+.fv .feat4 li.gold .ic{background:var(--gold);color:var(--deep-navy)}
+.fv .feat4 .ic{flex:none}
+@media(min-width:900px){.fv .feat4 li{justify-content:flex-start}}
+
+/* 公式PR動画 */
+.pr{overflow:hidden}
+.pr .waves{left:0;right:0;bottom:0;width:100%;height:110px}
+.pr .container{position:relative;z-index:1}
+.pr-grid{display:grid;gap:var(--sp-l)}
+.pr-num{display:flex;flex-direction:column;margin:var(--sp-m) 0 var(--sp-l);padding:var(--sp-m) 0 var(--sp-m) var(--sp-m);border-left:4px solid var(--gold);background:var(--white);border-radius:0 var(--r-panel) var(--r-panel) 0}
+.pr-num-k{font-size:.8rem;font-weight:700;color:var(--gold-ink);letter-spacing:.04em}
+.pr-num-v{font-size:1.05rem;font-weight:700;color:var(--deep-navy)}
+.pr-num-v b{font-family:var(--font-en);font-size:3.4rem;line-height:1.05;font-weight:700;color:var(--brand-navy);margin-right:4px;background:linear-gradient(transparent 72%,var(--gold-soft) 72%)}
+.pr-video{margin:0}
+.pr-video .yt{border-radius:var(--r-panel);box-shadow:0 10px 30px rgba(5,45,83,.12)}
+.pr-video .yt .play{width:76px;height:76px}
+.pr-video .yt .play::after{border-left-width:20px;border-top-width:12px;border-bottom-width:12px}
+.pr-video figcaption{font-size:.82rem;color:var(--sub);margin-top:8px}
+@media(min-width:900px){.pr-grid{grid-template-columns:5fr 7fr;column-gap:64px;align-items:center}.pr-num-v b{font-size:4.2rem}}
+
+/* アコギ・エレキ */
+.guitars-grid{display:grid;gap:var(--block);align-items:center}
+.g-compare{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-m)}
+.gc .ph{aspect-ratio:3/4}
+.gc-name{margin:12px 0 6px;font-weight:700;color:var(--deep-navy);line-height:1.4;font-size:.98rem}
+.gc-name small{display:block;font-family:var(--font-en);font-size:.68rem;letter-spacing:.16em;color:var(--active-blue)}
+.gc ul{list-style:none;margin:0;padding:0;font-size:.85rem;line-height:1.6}
+.gc li{padding:6px 0 6px 14px;border-top:1px solid #EADCB4;position:relative}
+.gc li::before{content:"";position:absolute;left:0;top:14px;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.guitars .label{color:var(--gold-ink)}
+@media(min-width:900px){.guitars-grid{grid-template-columns:5fr 6fr;column-gap:72px}.g-compare{gap:var(--sp-l)}}
+
+/* 家族割 */
+.fam-lead{font-weight:700;color:var(--deep-navy);font-size:1.1rem;margin-bottom:6px}
+.family .checks{margin-bottom:0}
+.discount-panel{margin-top:var(--block);background:var(--white);border:1px solid #F1DFA6;border-radius:var(--r-panel);padding:var(--sp-l);display:grid;gap:var(--sp-m)}
+.dp-badge{display:inline-block;margin:0 0 6px;background:var(--gold);color:var(--deep-navy);font-weight:800;font-size:1.25rem;border-radius:var(--r-label);padding:4px 14px;letter-spacing:.04em}
+.dp-lead{margin:0;font-weight:700;color:var(--brand-navy);font-size:1.1rem}
+.dp-table{width:100%;border-collapse:collapse;font-size:.92rem}
+.dp-table th,.dp-table td{padding:12px 8px;border-bottom:1px solid #EADCB4;text-align:left;vertical-align:middle}
+.dp-table thead th{font-size:.78rem;color:var(--sub);font-weight:600;border-bottom:1.5px solid #E5D3A0}
+.dp-table tbody th{color:var(--deep-navy);font-weight:700;white-space:nowrap}
+.dp-table td{color:var(--sub)}
+.dp-table td b{display:block;font-family:var(--font-en);font-size:1.35rem;color:var(--brand-navy);line-height:1.2}
+.dp-table .save{display:inline-block;margin-top:4px;font-size:.75rem;font-weight:700;color:var(--deep-navy);background:var(--gold-soft);border-radius:4px;padding:0 6px}
+.discount-panel .note{margin:0}
+.family .welcome{margin-top:var(--sp-m);text-align:center}
+@media(min-width:900px){.discount-panel{grid-template-columns:4fr 7fr;column-gap:48px;align-items:center;padding:var(--sp-xl) 40px}.discount-panel .note,.discount-panel .todo{grid-column:2}.dp-table td b{font-size:1.6rem}}
+
+/* 募集要項の追加情報 */
+.fee-family{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:var(--sp-l);padding:12px 16px;border-radius:var(--r-panel);background:var(--warm-ivory);border:1px solid #F1DFA6;color:var(--deep-navy);font-weight:600;font-size:.9rem;text-decoration:none}
+.fee-family span{background:var(--gold);border-radius:4px;padding:0 8px;font-size:.8rem;font-weight:700}
+.fee-family svg{width:16px;height:16px;margin-left:auto;color:var(--medium-navy)}
+.info-more{display:grid;gap:var(--sp-m);margin-top:var(--sp-l)}
+.im{background:var(--white);border:1px solid var(--border);border-radius:var(--r-panel);padding:var(--sp-l)}
+.im .h3{font-size:1.02rem;margin:0 0 var(--sp-s);color:var(--c-heading)}
+.im ul{margin:0;padding-left:1.1em;font-size:.9rem;display:grid;gap:6px}
+.im ul.cols{grid-template-columns:1fr 1fr;padding-left:1.1em;column-gap:24px}
+.im p{margin:0;font-size:.9rem}
+.im-note{margin-top:10px!important;color:var(--sub)}
+.map-link{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-weight:600;font-size:.9rem;min-height:44px}
+.map-link svg{width:18px;height:18px}
+
+/* 固定CTA：予約ボタン＋次回の日程 */
+.sticky{padding:6px var(--gutter) calc(8px + env(safe-area-inset-bottom))}
+.sticky .sticky-ev{margin:0 0 4px;font-size:.72rem;color:var(--sub);text-align:center;font-weight:500;line-height:1.5}
+.sticky .sticky-ev small{display:inline-block;font-size:.66rem;background:var(--gold);color:var(--deep-navy);border-radius:4px;padding:0 5px;margin-right:6px;font-weight:700}
+.sticky .sticky-ev span{color:var(--deep-navy);font-weight:600}
+.sticky .btn{display:flex;width:100%;min-height:50px;padding:0 16px;border-radius:var(--r-btn);background:var(--medium-navy);color:var(--white)}
+body.has-sticky{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+.sticky .btn{justify-content:center;gap:10px}
+@media(max-width:599px){.gc-name{font-size:.86rem;letter-spacing:-.01em}}
+.cta-sub [data-next]{display:block;color:var(--deep-navy);font-weight:600}
+.fe-act .btn{width:100%;padding:0 14px;gap:8px}.btn[data-reserve],.fe-act .btn{white-space:nowrap}@media(max-width:359px){.btn[data-reserve]{font-size:.92rem;padding:0 12px}}
+.pr .h2{font-size:clamp(1.5rem,6.2vw,2.25rem)}
