@@ -856,3 +856,235 @@ body.has-sticky{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
 .contact-mail a,footer a{color:inherit;text-decoration:underline;text-underline-offset:2px;word-break:break-all}
 .fv-visual .ph.main img{object-position:50% 60%}
 .contact-mail a,footer a{white-space:nowrap;word-break:normal}
+
+/* =====================================================================
+   最終仕上げ（2026-12-10）
+   ===================================================================== */
+/* FV */
+.fv-lead{margin:0;color:var(--deep-navy);font-size:.98rem;line-height:1.85}
+.fv-result .s small{display:block;font-size:.68rem;font-weight:600;color:var(--sub);margin-top:2px}
+@media(min-width:900px){.fv-result .s small{display:inline;margin:0 0 0 6px}}
+.fv-visual .ph.main img{object-position:50% 55%}
+
+/* YouTubeへのリンク */
+.yt-link{display:inline-flex;align-items:center;gap:4px;margin-left:10px;font-size:.78rem;font-weight:600;color:var(--active-blue);white-space:nowrap}
+.yt-link::before{content:"";width:0;height:0;border-left:7px solid currentColor;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent}
+.yt .play{transition:transform .2s}
+.yt:hover .play{transform:scale(1.06)}
+.yt img{display:block}
+
+/* PR動画：数字を主役に */
+.pr-num{flex-direction:column-reverse}
+.pr-num-k{font-size:.95rem;color:var(--deep-navy)}
+.pr-num-v{color:var(--gold-ink);font-size:.95rem}
+.pr .note{margin-top:var(--sp-xs);font-size:.8rem}
+@media(max-width:899px){.pr-video{margin:0 calc(var(--gutter) * -0.5)}}
+
+/* 03 簡易募集概要 */
+.quick{padding:var(--sp-2xl) 0;background:var(--white)}
+.quick-title{font-size:.95rem;font-weight:700;color:var(--deep-navy);margin:0 0 var(--sp-m);display:flex;align-items:center;gap:10px}
+.quick-title::before{content:"";width:18px;height:2px;background:var(--gold)}
+.quick-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.quick-list li{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"ic k" "b b" "s s";column-gap:8px;row-gap:2px;align-items:center;padding:14px 14px 12px;border:1px solid var(--border);border-radius:var(--r-panel);background:var(--white)}
+.quick-list .ic{grid-area:ic;width:28px;height:28px;border-radius:50%;background:var(--pale-blue);color:var(--active-blue);display:flex;align-items:center;justify-content:center}
+.quick-list .ic svg{width:17px;height:17px}
+.quick-list .k{grid-area:k;font-size:.78rem;font-weight:600;color:var(--sub)}
+.quick-list b{grid-area:b;font-family:var(--font-en);font-size:1.65rem;font-weight:700;color:var(--brand-navy);line-height:1.25;margin-top:6px}
+.quick-list b small{font-family:var(--font-ja);font-size:.82rem;margin-left:2px;color:var(--deep-navy)}
+.quick-list b.sm{font-family:var(--font-ja);font-size:1.05rem;line-height:1.4}
+.quick-list .s{grid-area:s;font-size:.72rem;color:var(--sub);line-height:1.5}
+.quick-list .gold{background:var(--warm-ivory);border-color:#F1DFA6}
+.quick-list .gold .ic{background:var(--gold);color:var(--deep-navy)}
+.quick-more{margin:var(--sp-m) 0 0;text-align:right}
+.quick-more a{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.92rem;min-height:44px}
+.quick-more svg{width:16px;height:16px}
+@media(min-width:900px){
+  .quick{padding:48px 0}
+  .quick-list{grid-template-columns:repeat(4,1fr);gap:16px}
+  .quick-list li{padding:18px 20px 16px}
+  .quick-list b{font-size:2rem}
+  .quick-list b.sm{font-size:1.15rem}
+  .quick-list .s{font-size:.8rem}
+}
+
+/* 04 学習成果：代表動画を大きく */
+.videos-feature{display:grid;gap:var(--sp-m);margin-top:var(--sp-l)}
+.videos-feature figure{margin:0}
+.videos-feature figcaption{font-size:.85rem;color:var(--sub);margin-top:8px;line-height:1.6}
+.v-sub{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.v-sub figcaption{font-size:.76rem}
+.v-sub .yt-link{display:flex;margin:2px 0 0}
+.v-sub .yt .play{width:44px;height:44px}
+.v-sub .yt .play::after{border-left-width:12px;border-top-width:7px;border-bottom-width:7px;margin-left:3px}
+@media(min-width:900px){.videos-feature{grid-template-columns:2fr 1fr;gap:var(--sp-l);align-items:start}.v-sub{grid-template-columns:1fr;gap:var(--sp-m)}}
+
+/* 07 学習アプリ */
+.app-visual{gap:14px;padding:8px 0 16px;align-items:flex-start}
+.phone{margin:0;width:min(44%,230px);aspect-ratio:auto;padding:7px;border-radius:26px;background:#0B3A66}
+.phone-2{margin-top:40px;opacity:1}
+.phone-screen{height:auto;aspect-ratio:691/1381;border-radius:20px;overflow:hidden;background:#F1F5F9}
+.phone-screen img{display:block;width:100%;height:100%;object-fit:cover}
+.phone figcaption{position:absolute;left:50%;bottom:-30px;transform:translateX(-50%);font-size:.75rem;font-weight:600;color:var(--sub);white-space:nowrap}
+.app-fee{display:inline-flex;align-items:center;gap:8px;margin:var(--sp-xs) 0 var(--sp-m);padding:8px 14px;background:var(--warm-ivory);border:1px solid #F1DFA6;border-radius:var(--r-btn);font-weight:700;font-size:.9rem;color:var(--deep-navy)}
+.app-fee svg{width:18px;height:18px;color:var(--gold-ink)}
+.app-feat{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid #CFE0F0}
+.app-feat li{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #CFE0F0}
+.app-feat .ic{width:40px;height:40px;border-radius:50%;background:var(--white);color:var(--active-blue);display:flex;align-items:center;justify-content:center}
+.app-feat .ic svg{width:20px;height:20px}
+.app-feat .h3{font-size:1rem;margin:0 0 2px}
+.app-feat p{margin:0;font-size:.88rem;line-height:1.7}
+@media(min-width:900px){
+  .app-grid{grid-template-columns:5fr 6fr;column-gap:72px}
+  .app-visual{gap:24px;padding-bottom:40px}
+  .app-feat{grid-template-columns:1fr 1fr;column-gap:32px}
+}
+
+/* 09 参加スタイル：体育館の写真 */
+.flex-photo{aspect-ratio:16/9;margin-top:var(--sp-l)}
+
+/* 06b アコギ・エレキ */
+.guitars{padding:calc(var(--sec) * .75) 0}
+.gc{background:var(--white);border-radius:var(--r-panel);padding:var(--sp-m) var(--sp-s) var(--sp-s);text-align:center}
+.gc-img{height:clamp(200px,52vw,320px);display:flex;align-items:center;justify-content:center;background:radial-gradient(closest-side,var(--pale-blue),transparent);}
+.gc-img picture,.gc-img img{height:100%;width:auto;display:block}
+.gc-name{margin:10px 0 4px}
+.gc ul{text-align:left;display:inline-block}
+.gc li{border-top:0;padding:2px 0 2px 14px}
+.gc li::before{top:11px}
+@media(min-width:900px){.gc-img{height:340px}.gc{padding:var(--sp-l) var(--sp-m) var(--sp-m)}}
+
+/* 10 家族割：金額を先に */
+.family{padding:var(--sec) 0}
+.family .sec-head{margin-bottom:var(--sp-l)}
+.family .discount-panel{margin-top:0;grid-template-columns:1fr}
+.dp-badge{font-size:1rem;padding:2px 12px}
+.dp-hero{margin-top:var(--sp-s);display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;color:var(--deep-navy);font-weight:700}
+.dp-hero .k{font-size:.95rem}
+.dp-hero .v{font-size:1.1rem}
+.dp-hero b{font-family:var(--font-en);font-size:2.6rem;color:var(--brand-navy);line-height:1;margin:0 2px;background:linear-gradient(transparent 70%,var(--gold-soft) 70%)}
+.dp-table thead th{font-size:.72rem;line-height:1.4;padding:8px 4px}
+.dp-table th,.dp-table td{padding:12px 4px}
+.dp-table td.n{color:var(--sub);font-size:.85rem;text-decoration:line-through;text-decoration-color:rgba(91,109,128,.5)}
+.dp-table tr.one td.n{text-decoration:none}
+.dp-table td.f b{font-size:1.3rem}
+.dp-table td.d{font-weight:700;color:var(--deep-navy)}
+.dp-table .save{margin:0;font-size:.9rem;padding:2px 8px;white-space:nowrap}
+.family-more{display:grid;gap:var(--sp-m);margin-top:var(--sp-l)}
+.family-more p{margin:0}
+.family-more .checks{margin:0}
+.fam-lead{margin-bottom:6px!important}
+@media(min-width:900px){
+  .family .discount-panel{grid-template-columns:4fr 7fr;align-items:center}
+  .dp-hero b{font-size:3.4rem}
+  .dp-table thead th{font-size:.8rem;padding:10px 8px}
+  .dp-table th,.dp-table td{padding:14px 8px}
+  .dp-table td.f b{font-size:1.7rem}
+  .family-more{grid-template-columns:1fr 1fr;column-gap:64px;align-items:center}
+}
+@media(max-width:420px){.dp-table td.n{font-size:.78rem}.dp-table .save{font-size:.82rem;padding:2px 5px}}
+
+/* 12 声：3件＋展開 */
+@media(min-width:1000px){.voices-sec .voice-grid{columns:auto;display:grid;grid-template-columns:repeat(3,1fr);column-gap:var(--sp-xl)}.voices-sec .voice-grid .v{margin-bottom:var(--sp-m)}}
+@media(min-width:700px) and (max-width:999px){.voices-sec .voice-grid{columns:1}}
+
+/* 14 募集要項：カテゴリー別 */
+.info-top{margin-bottom:var(--sp-l)}
+.info-top .h2{margin:0}
+.info-main{display:grid;gap:var(--sp-m)}
+.info-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r-panel);padding:var(--sp-l)}
+.ic-h{display:flex;align-items:center;gap:10px;font-size:1rem;font-weight:700;color:var(--c-heading);margin:0 0 var(--sp-s)}
+.ic-h span,.im summary span{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:6px;background:var(--pale-blue);color:var(--active-blue);font-family:var(--font-en);font-size:.78rem;font-weight:700;flex:none}
+.ic-h2{margin-top:var(--sp-l)}
+.info-card .fee{margin:0;padding:var(--sp-m) var(--sp-l);background:var(--pale-blue)}
+.info-card .fee-family{margin-top:var(--sp-s)}
+.info-card .info div{padding:12px 0}
+.info-card .info dd{font-size:.94rem}
+@media(min-width:760px){.info-card .info div{grid-template-columns:130px 1fr;gap:var(--sp-m)}.info-card .info dt{font-size:.88rem}}
+.info-more{grid-template-columns:1fr;margin-top:var(--sp-m)}
+.im{padding:0}
+.im summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:16px var(--sp-l);font-weight:700;color:var(--c-heading);position:relative;min-height:56px}
+.im summary::-webkit-details-marker{display:none}
+.im summary::after{content:"";position:absolute;right:22px;top:50%;width:8px;height:8px;border-right:1.5px solid var(--brand-navy);border-bottom:1.5px solid var(--brand-navy);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.im[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.im > :not(summary){margin-left:var(--sp-l)!important;margin-right:var(--sp-l)!important}
+.im > :last-child{margin-bottom:var(--sp-l)!important}
+.im-lead{margin-bottom:8px!important;font-weight:600;color:var(--deep-navy)}
+@media(min-width:900px){
+  .info-main{grid-template-columns:5fr 7fr;gap:var(--sp-l);align-items:stretch}
+  .info-card{padding:var(--sp-xl)}
+  .info-more{grid-template-columns:repeat(3,1fr);gap:var(--sp-l);align-items:start}
+  .im summary{cursor:default;pointer-events:none}
+  .im summary::after{display:none}
+}
+
+/* 15 説明会でわかること */
+.learn-box{background:var(--pale-blue);border-radius:var(--r-panel);padding:var(--sp-l);margin-bottom:var(--sp-l)}
+.lb-title{margin:0 0 10px;font-weight:700;color:var(--c-heading)}
+.lb-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.lb-list li{display:grid;grid-template-columns:22px 1fr;gap:8px;font-size:.93rem;color:var(--deep-navy)}
+.lb-list li::before{content:"";width:18px;height:18px;margin-top:4px;border-radius:50%;background:var(--active-blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+@media(min-width:900px){.learn-box{display:grid;grid-template-columns:auto 1fr;column-gap:40px;align-items:center;padding:var(--sp-l) var(--sp-xl)}.lb-title{margin:0}.lb-list{grid-template-columns:1fr 1fr 1fr;column-gap:24px}}
+
+/* 講師写真（正方形） */
+.teacher-photo{aspect-ratio:1}
+.teacher .record .yt-link{margin:8px 0 0}
+.pr-num{flex-direction:column}
+.pr-num-v{font-size:1.05rem}
+.gc-name{word-break:keep-all}
+.dp-table td.f b{white-space:nowrap}
+@media(max-width:599px){
+  .dp-table td.f b{font-size:1.12rem}
+  .dp-table thead th{font-size:.68rem}
+  /* アプリ画面：スマホでは横スクロールで大きく見せる */
+  .app-visual{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--gutter) * -1);padding:8px var(--gutter) 44px;gap:16px;scrollbar-width:none}
+  .app-visual::-webkit-scrollbar{display:none}
+  .app-visual .ring{display:none}
+  .phone{flex:0 0 66%;width:auto;max-width:none;scroll-snap-align:center}
+  .phone-2{margin-top:0}
+  .app-visual::after{content:"";flex:0 0 1px}
+}
+.app-swipe{display:none}
+@media(max-width:599px){.app-swipe{display:block;margin:-28px 0 var(--sp-l);text-align:center;font-size:.75rem;color:var(--sub)}}
+@media(max-width:899px){.teacher-photo{aspect-ratio:4/3}.teacher-photo img{object-position:50% 20%}}
+/* 写真素材（2026-12-10 支給分） */
+.fv-visual .main{aspect-ratio:4/3}
+.fv-visual .ph.main img{object-position:50% 50%}
+@media(min-width:900px){.fv-visual .main{aspect-ratio:auto}.fv-visual .ph.main img{object-position:50% 45%}}
+.method-photo{margin:var(--sp-l) 0 0;aspect-ratio:16/10!important;overflow:visible}
+.method-photo picture{position:absolute;inset:0;border-radius:var(--r-photo);overflow:hidden}
+.method-photo figcaption{position:absolute;right:10px;bottom:10px;background:rgba(255,255,255,.88);font-size:.72rem;padding:2px 8px;border-radius:4px;color:var(--deep-navy)}
+.sys-photo{aspect-ratio:16/9;margin:0 0 var(--block)}
+@media(min-width:900px){.sys-photo{aspect-ratio:21/8}.sys-photo img{object-position:50% 40%}}
+.stage-photos .s1{aspect-ratio:1500/722}
+.gnav a{white-space:nowrap}
+@media(min-width:900px){
+  .info-more{grid-template-columns:repeat(3,1fr);grid-template-rows:auto auto}
+  .info-more .im:nth-child(1){grid-column:1 / span 2;grid-row:1 / span 2}
+  .info-more .im:nth-child(1) ul{display:block;columns:2;column-gap:32px}
+  .info-more .im:nth-child(1) li{break-inside:avoid;margin-bottom:8px}
+}
+@media(min-width:900px){.learn-box{display:block}.lb-title{margin:0 0 10px}.lb-list{grid-template-columns:repeat(3,auto);justify-content:start;column-gap:40px}}
+/* スマホのコンパクト化 */
+@media(max-width:899px){
+  .about-sign{display:none}
+  .svc-rhythm{display:none}
+  .svc li{padding:var(--sp-m) 0}
+  .teacher .record{grid-template-columns:42% 1fr;gap:12px;align-items:start}
+  .teacher .record .h3{font-size:.95rem}
+  .teacher .record p{font-size:.82rem;line-height:1.7;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .teacher .record .yt .play{width:40px;height:40px}
+  .teacher .record .yt .play::after{border-left-width:11px;border-top-width:7px;border-bottom-width:7px}
+  .flex-list li{padding:var(--sp-m) 0}
+  .app-feat li{padding:12px 0}
+  .t-step{padding-bottom:var(--sp-l)}
+}
+.songs-line{margin:0 0 var(--sp-s);font-size:.88rem;color:var(--deep-navy);line-height:1.8}
+.songs-line span{display:inline-block;margin-right:8px;font-size:.72rem;font-weight:700;color:var(--gold-ink);background:var(--gold-soft);border-radius:4px;padding:0 6px}
+@media(max-width:899px){
+  .fv-result{bottom:-36px;padding:8px 14px 8px 12px}
+  .fv-result .k{font-size:.72rem}
+  .fv-result .v{font-size:1.05rem}
+  .fv-result .v b{font-size:1.6rem}
+  .fv-visual{margin-bottom:28px}
+}
+@media(max-width:899px){br.pc{display:none}}
