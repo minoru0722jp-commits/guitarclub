@@ -1088,3 +1088,5 @@ body.has-sticky{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
   .fv-visual{margin-bottom:28px}
 }
 @media(max-width:899px){br.pc{display:none}}
+.yt[data-local] .play{top:auto;left:auto;right:4%;bottom:7%;margin:0}
+@media(max-width:599px){.pr-video .yt .play{width:58px;height:58px}.pr-video .yt .play::after{border-left-width:16px;border-top-width:10px;border-bottom-width:10px}}
